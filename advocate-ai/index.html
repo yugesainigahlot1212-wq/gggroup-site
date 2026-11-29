@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Advocate AI – App Demo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="app.css" />
+    <link rel="stylesheet" href="app-hero.css" />
+    <style>
+      body{background:#e6e9ef}
+      .page.x-page{padding:0;max-width:420px}
+      .x-phone{--navy:#0B1F3A;--gold:#C9A24B;--bg:#F4F6FA;max-width:420px;margin:0 auto;min-height:100vh;background:var(--bg);color:#13233d;font-family:"Noto Sans Devanagari",var(--sans);font-size:15px;position:relative;padding-bottom:84px;box-shadow:0 0 40px rgba(0,0,0,.15)}
+      .x-phone *{box-sizing:border-box}
+      .x-top{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;display:flex;align-items:center;gap:8px;padding:10px 14px}
+      .x-logo{font-weight:600;letter-spacing:.04em;flex:1;font-size:16px}
+      .x-logo b{color:var(--gold)}
+      .x-badge{background:var(--gold);color:var(--navy);font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px;letter-spacing:.05em}
+      .x-lang{background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:999px;min-height:36px;padding:0 12px;font:inherit;font-size:13px;cursor:pointer}
+      .x-body{padding:14px}
+      .x-h{font-size:20px;font-weight:600;margin:6px 0 12px;color:var(--navy)}
+      .x-h2{font-size:15px;font-weight:600;margin:18px 0 8px;color:var(--navy)}
+      .x-sub{color:#5a6880;font-size:13px;margin:0 0 10px}
+      .x-card{background:#fff;border-radius:14px;padding:12px 14px;margin-bottom:10px;box-shadow:0 1px 3px rgba(11,31,58,.08);border:1px solid #e3e7ef}
+      .x-card.x-tap{cursor:pointer}
+      .x-row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+      .x-muted{color:#5a6880;font-size:13px}
+      .x-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+      .x-tile{background:#fff;border-radius:12px;padding:10px;border:1px solid #e3e7ef;min-height:76px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+      .x-tile b{display:block;font-size:24px;color:var(--navy)}
+      .x-tile span{font-size:12px;color:#5a6880;line-height:1.3;display:block}
+      .x-tile.x-gold{background:var(--navy);border-color:var(--navy)}
+      .x-tile.x-gold b{color:var(--gold)}.x-tile.x-gold span{color:#cfd7e4}
+      .x-badge,.x-st,.x-conf,.x-nav button,.x-soon{font-size:12px!important}
+      .x-lang{min-height:44px!important;min-width:44px}
+      .x-hero{background-color:#0B1F3A;background-image:linear-gradient(135deg,#0B1F3A,#1c3a66);color:#fff;border-radius:16px;padding:16px;margin-bottom:12px}
+      .x-hero p{margin:4px 0 0;color:#cfd7e4;font-size:13px}
+      .x-hero h2{margin:0;font-size:20px;color:#fff}
+      .x-in,.x-sel,.x-ta{width:100%;min-height:46px;border:1px solid #cdd4e0;border-radius:10px;padding:10px 12px;font:inherit;background:#fff;color:#13233d;margin-bottom:10px}
+      .x-ta{min-height:70px}
+      .x-lbl{font-size:12px;color:#5a6880;display:block;margin-bottom:4px}
+      .x-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:10px;border:0;background:var(--navy);color:#fff;font:inherit;font-weight:600;cursor:pointer;gap:6px}
+      .x-btn.x-full{width:100%}
+      .x-btn.x-g{background:var(--gold);color:var(--navy)}
+      .x-btn.x-o{background:#fff;color:var(--navy);border:1px solid #cdd4e0}
+      .x-btn.x-sm{min-height:38px;padding:0 12px;font-size:13px}
+      .x-link{background:none;border:0;color:#1c4f9c;font:inherit;text-decoration:underline;cursor:pointer;min-height:44px;padding:0}
+      .x-st{font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px;background:#e6f4ea;color:#1b6b34;white-space:nowrap}
+      .x-st.x-closed{background:#eceff4;color:#5a6880}.x-st.x-pend{background:#fff3dd;color:#8a5a00}
+      .x-conf{background:#fde8e8;color:#a3201d;font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px}
+      .x-confc{border-left:4px solid #d23a35}
+      .x-nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:420px;background:#fff;border-top:1px solid #e3e7ef;display:grid;grid-template-columns:repeat(5,1fr);z-index:6}
+      .x-nav button{background:none;border:0;min-height:62px;font:inherit;font-size:11px;color:#5a6880;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+      .x-nav button i{font-style:normal;font-size:20px}
+      .x-nav button.on{color:var(--navy);font-weight:600;box-shadow:inset 0 3px 0 var(--gold)}
+      .x-seg{display:flex;background:#e3e7ef;border-radius:10px;padding:3px;margin-bottom:12px}
+      .x-seg button{flex:1;min-height:40px;border:0;background:none;border-radius:8px;font:inherit;cursor:pointer;color:#13233d}
+      .x-seg button.on{background:#fff;font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.1)}
+      .x-filt{display:flex;gap:8px}.x-filt .x-sel{flex:1;font-size:13px}
+      .x-kv{display:grid;grid-template-columns:40% 60%;gap:6px 8px;font-size:14px}
+      .x-kv dt{color:#5a6880}.x-kv dd{margin:0;font-weight:500}
+      .x-tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid #cdd4e0}
+      .x-tl li{position:relative;padding:0 0 14px 8px}
+      .x-tl li::before{content:"";position:absolute;left:-25px;top:4px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--navy)}
+      .x-tl li.x-next::before{background:var(--gold);border-color:var(--gold)}
+      .x-back{background:none;border:0;font:inherit;color:var(--navy);min-height:44px;cursor:pointer;padding:0;font-weight:600}
+      .x-err{color:#a3201d;font-size:13px;margin:0 0 8px}
+      .x-ok{background:#e6f4ea;color:#1b6b34;border-radius:10px;padding:12px;margin-bottom:10px}
+      .x-foot{text-align:center;font-size:12px;color:#5a6880;padding:16px 0 4px}
+      .x-search{position:relative}
+      .x-list{margin:0;padding-left:18px}
+      .x-plan.x-pop{border:2px solid var(--gold)}
+      .x-price{font-size:22px;font-weight:600;color:var(--navy)}
+      .x-soon{font-size:11px;background:#eceff4;color:#5a6880;padding:3px 8px;border-radius:999px}
+      .x-wa{background:#efeae2;border-radius:14px;overflow:hidden;border:1px solid #d9d2c5}
+      .x-wahead{background:#075E54;color:#fff;padding:10px 12px;display:flex;align-items:center;gap:10px}
+      .x-wahead i{width:36px;height:36px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-style:normal;font-weight:600}
+      .x-wamsgs{padding:12px;min-height:300px;max-height:52vh;overflow-y:auto;display:flex;flex-direction:column;gap:6px}
+      .x-msg{max-width:85%;padding:8px 10px;border-radius:10px;font-size:14px;line-height:1.45;box-shadow:0 1px 1px rgba(0,0,0,.1);white-space:pre-line}
+      .x-msg.me{align-self:flex-end;background:#d9fdd3}.x-msg.bot{align-self:flex-start;background:#fff}
+      .x-chips{display:flex;gap:6px;overflow-x:auto;padding:8px 10px;background:#f0f0f0}
+      .x-chip{flex:none;border:1px solid #075E54;color:#075E54;background:#fff;border-radius:999px;min-height:36px;padding:0 12px;font:inherit;font-size:13px;cursor:pointer}
+      .x-wabar{display:flex;gap:6px;padding:8px;background:#f0f0f0}
+      .x-wabar input{flex:1;min-height:44px;border:0;border-radius:22px;padding:0 14px;font:inherit}
+      .x-wabar button{width:44px;height:44px;border-radius:50%;border:0;background:#075E54;color:#fff;font-size:18px;cursor:pointer}
+      .x-pre{white-space:pre-wrap;font-family:inherit;font-size:13px;background:#fff;border-radius:12px;padding:12px;border:1px solid #e3e7ef;margin:0}
+    </style>
+  </head>
+  <body>
+    <div class="page x-page" id="top">
+      <div class="x-phone">
+        <div class="x-top">
+          <div class="x-logo">ADVOCATE <b>AI</b></div>
+          <span class="x-badge">DEMO MODE</span>
+          <button class="x-lang" id="langBtn" onclick="toggleLang()">English</button>
+        </div>
+        <div class="x-body" id="app"></div>
+        <nav class="x-nav" id="nav" hidden></nav>
+      </div>
+    </div>
+    <script src="app.js"></script>
+    <script>
+      var S={lang:"hi",user:null,scr:"login",d:{},calView:"day",calDate:"2026-11-29",q:"",fs:"",fc:"",chat:[],pend:null,idn:123};
+      var TODAY="2026-11-29",TOM="2026-11-30";
+      var COURTS=["Civil Court Beawar","District & Sessions Court Ajmer","Rajasthan High Court Jaipur Bench","Family Court Ajmer","Consumer Commission Ajmer"];
+      var DISTS=["Ajmer","Beawar","Jaipur","Jodhpur","Udaipur","Kota","Bikaner"];
+      var CLIENTS=[
+        {id:1,name:"Ramlal Choudhary",hi:"रामलाल चौधरी",mob:"98290 11223",city:"Beawar"},
+        {id:2,name:"Sita Devi",hi:"सीता देवी",mob:"94140 22334",city:"Ajmer"},
+        {id:3,name:"Mohan Singh Rathore",hi:"मोहन सिंह राठौड़",mob:"99280 33445",city:"Beawar"},
+        {id:4,name:"Kailash Kumawat",hi:"कैलाश कुमावत",mob:"98870 44556",city:"Ajmer"},
+        {id:5,name:"Geeta Sharma",hi:"गीता शर्मा",mob:"94610 55667",city:"Ajmer"},
+        {id:6,name:"M/s Shree Traders",hi:"मै. श्री ट्रेडर्स",mob:"0145 2661234",city:"Beawar"}];
+      function H(d,s,n){return {d:d,s:s,n:n||""}}
+      var CASES=[
+        {no:"125",cnr:"RJBW010001252024",title:"Ramlal Choudhary vs Bhanwar Lal",type:"Civil Suit (Injunction)",cl:1,opp:"Bhanwar Lal",oppAdv:"Adv. R.K. Jain",court:COURTS[0],dist:"Beawar",judge:"Sh. A.K. Mathur, Civil Judge",filed:"2024-03-12",prev:"2026-10-18",next:"2026-11-29",time:"11:00",stage:"Evidence",status:"Active",fee:45000,order:false,notes:"Plaintiff witness PW-2 to be examined.",hist:[H("2024-03-12","Filing"),H("2025-06-20","Written statement"),H("2026-10-18","Issues framed")]},
+        {no:"210",cnr:"RJAJ040002102025",title:"Sita Devi vs Rajendra Prasad",type:"Maintenance (Sec. 144 BNSS)",cl:2,opp:"Rajendra Prasad",oppAdv:"Adv. S. Bhati",court:COURTS[3],dist:"Ajmer",judge:"Smt. N. Gupta, Principal Judge",filed:"2025-01-08",prev:"2026-10-25",next:"2026-11-29",time:"11:00",stage:"Arguments",status:"Active",fee:30000,order:true,notes:"Interim maintenance order awaited.",hist:[H("2025-01-08","Filing"),H("2025-09-14","Reply filed"),H("2026-10-25","Evidence closed")]},
+        {no:"342",cnr:"RJAJ010003422026",title:"State vs Mohan Singh Rathore",type:"Bail Application",cl:3,opp:"State of Rajasthan",oppAdv:"Public Prosecutor",court:COURTS[1],dist:"Ajmer",judge:"Sh. V.S. Rao, Sessions Judge",filed:"2026-11-02",prev:"2026-11-15",next:"2026-11-29",time:"14:30",stage:"Bail hearing",status:"Active",fee:25000,order:false,notes:"Case diary called from police.",hist:[H("2026-11-02","Filing"),H("2026-11-15","Notice to PP")]},
+        {no:"88",cnr:"RJHC020000882025",title:"Ramlal Choudhary vs State of Rajasthan",type:"Civil Writ Petition",cl:1,opp:"State of Rajasthan",oppAdv:"AAG",court:COURTS[2],dist:"Jaipur",judge:"Hon'ble Justice P.K. Sharma",filed:"2025-07-21",prev:"2026-09-30",next:"2026-11-30",time:"10:30",stage:"Reply awaited",status:"Active",fee:60000,order:true,notes:"Land acquisition compensation.",hist:[H("2025-07-21","Filing"),H("2026-01-12","Notice issued"),H("2026-09-30","Time for reply")]},
+        {no:"156",cnr:"RJAJ050001562025",title:"Kailash Kumawat vs HDFC Ergo",type:"Consumer Complaint",cl:4,opp:"HDFC Ergo General Insurance",oppAdv:"Adv. M. Lodha",court:COURTS[4],dist:"Ajmer",judge:"President, DCDRC Ajmer",filed:"2025-04-03",prev:"2026-10-10",next:"2026-11-30",time:"12:00",stage:"Final arguments",status:"Active",fee:20000,order:false,notes:"Claim ₹4.2 lakh, vehicle damage.",hist:[H("2025-04-03","Filing"),H("2025-11-20","Reply filed"),H("2026-10-10","Evidence")]},
+        {no:"412",cnr:"RJAJ040004122026",title:"Geeta Sharma vs Vinod Sharma",type:"Divorce Petition",cl:5,opp:"Vinod Sharma",oppAdv:"Adv. K. Soni",court:COURTS[3],dist:"Ajmer",judge:"Smt. N. Gupta, Principal Judge",filed:"2026-02-14",prev:"2026-11-05",next:"2026-12-02",time:"11:30",stage:"Mediation",status:"Active",fee:35000,order:false,notes:"Mediation report due.",hist:[H("2026-02-14","Filing"),H("2026-11-05","Referred to mediation")]},
+        {no:"77",cnr:"RJBW010000772024",title:"M/s Shree Traders vs Agarwal Builders",type:"Money Recovery Suit",cl:6,opp:"Agarwal Builders",oppAdv:"Adv. D. Agarwal",court:COURTS[0],dist:"Beawar",judge:"Sh. A.K. Mathur, Civil Judge",filed:"2024-08-30",prev:"2026-11-08",next:"2026-12-04",time:"11:00",stage:"Plaintiff evidence",status:"Active",fee:50000,order:false,notes:"Recovery of ₹8.6 lakh.",hist:[H("2024-08-30","Filing"),H("2026-11-08","Issues framed")]},
+        {no:"519",cnr:"RJBW010005192025",title:"Mohan Singh Rathore vs Prem Singh",type:"Partition Suit",cl:3,opp:"Prem Singh",oppAdv:"Adv. L. Chouhan",court:COURTS[0],dist:"Beawar",judge:"Sh. R. Meena, Civil Judge (Sr. Div.)",filed:"2025-05-17",prev:"2026-10-28",next:"2026-12-08",time:"10:30",stage:"Commission report",status:"Active",fee:40000,order:true,notes:"Survey commission report pending.",hist:[H("2025-05-17","Filing"),H("2026-10-28","Commissioner appointed")]},
+        {no:"233",cnr:"RJHC020002332026",title:"M/s Shree Traders vs Commercial Tax Dept.",type:"Tax Appeal",cl:6,opp:"Commercial Tax Department",oppAdv:"Govt. Counsel",court:COURTS[2],dist:"Jaipur",judge:"Hon'ble Justice A. Mehta",filed:"2026-06-11",prev:"2026-10-20",next:"2026-12-15",time:"10:30",stage:"Admission",status:"Active",fee:55000,order:false,notes:"Stay application pending.",hist:[H("2026-06-11","Filing"),H("2026-10-20","Listed for admission")]},
+        {no:"301",cnr:"RJAJ010003012023",title:"Sita Devi vs Laxman Singh",type:"Criminal Complaint (138 NI Act)",cl:2,opp:"Laxman Singh",oppAdv:"Adv. P. Tak",court:COURTS[1],dist:"Ajmer",judge:"Sh. V.S. Rao, Sessions Judge",filed:"2023-04-19",prev:"2026-09-12",next:"",time:"",stage:"Disposed – Compromise",status:"Closed",fee:15000,order:false,notes:"Settled; amount received.",hist:[H("2023-04-19","Filing"),H("2026-09-12","Disposed by compromise")]}];
+      var PAYS=[{cl:1,amt:30000,d:"2026-08-10",m:"UPI"},{cl:1,amt:20000,d:"2026-11-29",m:"Cash"},{cl:2,amt:25000,d:"2026-09-05",m:"UPI"},{cl:3,amt:40000,d:"2026-11-03",m:"Bank"},{cl:4,amt:10000,d:"2026-05-01",m:"Cash"},{cl:5,amt:15000,d:"2026-11-29",m:"UPI"},{cl:6,amt:60000,d:"2026-07-22",m:"Cheque"}];
+      var TASKS=["Draft reply – WP 88","File vakalatnama – Case 342","Collect certified copy – Case 125","Mediation brief – Case 412"];
+      var ACT=[["10:05","Payment ₹20,000 received – Ramlal Choudhary","₹20,000 भुगतान प्राप्त – रामलाल चौधरी"],["09:40","Case 342 cause list updated","केस 342 की कॉज़ लिस्ट अपडेट"],["Yesterday","Next date added – Case 77 (4 Dec)","अगली तारीख जोड़ी – केस 77 (4 दिसंबर)"],["Yesterday","New client added – Kailash Kumawat","नया क्लाइंट – कैलाश कुमावत"]];
+      var T={
+        tag:["आपकी वकालत। एक स्मार्ट सहायक।","Your Legal Practice. One Smart Assistant."],
+        login:["लॉगिन","Login"],mob:["मोबाइल नंबर","Mobile number"],send:["OTP भेजें","Send OTP"],otp:["OTP दर्ज करें","Enter OTP"],otpHint:["डेमो OTP: 123456","Demo OTP: 123456"],verify:["सत्यापित करें","Verify"],badOtp:["गलत OTP। 123456 डालें।","Wrong OTP. Use 123456."],badMob:["10 अंकों का मोबाइल नंबर डालें","Enter a 10-digit mobile number"],
+        newAcc:["नया खाता? रजिस्टर करें","New here? Register"],reg:["रजिस्ट्रेशन","Register"],name:["पूरा नाम","Full name"],email:["ईमेल","Email"],pwd:["पासवर्ड","Password"],enr:["बार काउंसिल एनरोलमेंट नं.","Bar Council Enrollment No."],sbc:["राज्य बार काउंसिल","State Bar Council"],dist:["ज़िला","District"],pcourt:["मुख्य न्यायालय","Primary Court"],acct:["खाता प्रकार","Account Type"],
+        ind:["व्यक्तिगत अधिवक्ता","Individual Advocate"],firm:["लॉ फर्म","Law Firm"],under:["लॉ फर्म के अधीन अधिवक्ता","Advocate under Law Firm"],create:["खाता बनाएँ","Create account"],regOk:["रजिस्ट्रेशन सफल! आपकी यूज़र ID:","Registration successful! Your User ID:"],goLogin:["लॉगिन पर जाएँ","Go to login"],back:["← वापस","← Back"],
+        dash:["डैशबोर्ड","Dashboard"],cases:["केस","Cases"],cal:["कैलेंडर","Calendar"],clients:["क्लाइंट","Clients"],more:["और","More"],
+        hello:["नमस्ते Adv. Sharma जी","Namaste Adv. Sharma ji"],todayIs:["आज: शनिवार, 29 नवंबर 2026","Today: Saturday, 29 November 2026"],
+        total:["कुल केस","Total cases"],active:["सक्रिय","Active"],closed:["बंद","Closed"],tdy:["आज की सुनवाई","Today's hearings"],tmr:["कल की सुनवाई","Tomorrow's hearings"],n7:["अगले 7 दिन","Next 7 days"],pord:["लंबित आदेश","Pending orders"],ptask:["लंबित कार्य","Pending tasks"],
+        recent:["हाल की गतिविधि","Recent activity"],srch:["केस, क्लाइंट, CNR खोजें…","Search case, client, CNR…"],none:["कुछ नहीं मिला","Nothing found"],conflict:["टकराव","Conflict"]
+      };
+      function t(k){return (T[k]||[k,k])[S.lang=="hi"?0:1]}
+      var MH=["जनवरी","फ़रवरी","मार्च","अप्रैल","मई","जून","जुलाई","अगस्त","सितंबर","अक्टूबर","नवंबर","दिसंबर"],ME=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+      function fd(s,noY){if(!s)return "—";var p=s.split("-");return +p[2]+" "+(S.lang=="hi"?MH:ME)[+p[1]-1]+(noY?"":" "+p[0])}
+      function rs(n){return "₹"+Number(n).toLocaleString("en-IN")}
+      function cl(id){return CLIENTS.find(function(c){return c.id==id})}
+      function cn(id){var c=cl(id);return S.lang=="hi"?c.hi:c.name}
+      function addD(s,n){var d=new Date(s+"T00:00:00Z");d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)}
+      function on(d){return CASES.filter(function(c){return c.next==d&&c.status!="Closed"}).sort(function(a,b){return a.time<b.time?-1:1})}
+      function range(a,b){return CASES.filter(function(c){return c.next&&c.next>=a&&c.next<=b&&c.status!="Closed"})}
+      function isConf(c){return CASES.some(function(o){return o!==c&&o.next&&o.next==c.next&&o.time==c.time&&o.court!=c.court&&o.status!="Closed"})}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(m){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]})}
+      function v(id){var e=document.getElementById(id);return e?e.value.trim():""}
+      function go(s,d){S.scr=s;S.d=d||{};render();window.scrollTo(0,0)}
+      function toggleLang(){S.lang=S.lang=="hi"?"en":"hi";document.documentElement.lang=S.lang;render()}
+      function opts(a,sel){return a.map(function(x){var val=Array.isArray(x)?x[0]:x,lab=Array.isArray(x)?x[1]:x;return '<option value="'+esc(val)+'"'+(val==sel?" selected":"")+">"+esc(lab)+"</option>"}).join("")}
+      function caseCard(c){var conf=isConf(c);return '<div class="x-card x-tap'+(conf?" x-confc":"")+'" onclick="go(\'case\',{no:\''+c.no+'\'})"><div class="x-row"><b>'+(S.lang=="hi"?"केस ":"Case ")+c.no+'</b><span>'+(conf?'<span class="x-conf">⚠ '+t("conflict")+'</span> ':"")+'<span class="x-st'+(c.status=="Closed"?" x-closed":"")+'">'+(S.lang=="hi"?(c.status=="Closed"?"बंद":"सक्रिय"):c.status)+'</span></span></div><div>'+esc(c.title)+'</div><div class="x-muted">'+esc(c.court)+(c.next?" · "+fd(c.next)+" "+c.time:"")+' · '+esc(c.stage)+'</div></div>'}
+      function wrap(n,s){return n?s:'<p class="x-muted">'+t("none")+"</p>"}
+
+      /* ---------- Login / Register ---------- */
+      var SCR={};
+      SCR.login=function(){return '<div class="x-hero" style="margin-top:20px;text-align:center;padding:28px 16px"><div style="font-size:40px">⚖️</div><h2>ADVOCATE AI</h2><p>'+t("tag")+'</p></div><div class="x-card"><div class="x-h">'+t("login")+'</div>'+(S.d.otp?'<p class="x-sub">+91 '+esc(S.d.mob)+'</p><label class="x-lbl" for="otp">'+t("otp")+'</label><input class="x-in" id="otp" inputmode="numeric" maxlength="6" placeholder="••••••"><p class="x-ok" style="padding:8px 12px">🔑 '+t("otpHint")+'</p>'+(S.d.err?'<p class="x-err">'+t("badOtp")+"</p>":"")+'<button class="x-btn x-full" onclick="verify()">'+t("verify")+'</button> <button class="x-link" onclick="go(\'login\')">'+t("back")+'</button>':'<label class="x-lbl" for="mob">'+t("mob")+'</label><input class="x-in" id="mob" inputmode="numeric" maxlength="10" placeholder="98290 00000" value="9829012345">'+(S.d.err?'<p class="x-err">'+t("badMob")+"</p>":"")+'<button class="x-btn x-full" onclick="sendOtp()">'+t("send")+"</button>")+'</div><div style="text-align:center"><button class="x-link" onclick="go(\'register\')">'+t("newAcc")+'</button></div><p class="x-foot">Demo prototype – sample data only.</p>'};
+      function sendOtp(){var m=v("mob").replace(/\D/g,"");if(m.length!=10)return go("login",{err:1});go("login",{otp:1,mob:m})}
+      function verify(){if(v("otp")!="123456")return go("login",{otp:1,mob:S.d.mob,err:1});S.user="Adv. Sharma";go("dash")}
+      SCR.register=function(){if(S.d.id)return '<div class="x-card" style="margin-top:20px"><div class="x-ok">✅ '+t("regOk")+'<div style="font-size:24px;font-weight:600;margin-top:6px">'+S.d.id+'</div></div><p>'+esc(S.d.name)+'</p><button class="x-btn x-full" onclick="go(\'login\')">'+t("goLogin")+"</button></div>";
+        function f(id,k,type){return '<label class="x-lbl" for="'+id+'">'+t(k)+'</label><input class="x-in" id="'+id+'" type="'+(type||"text")+'">'}
+        return '<button class="x-back" onclick="go(\'login\')">'+t("back")+'</button><div class="x-h">'+t("reg")+'</div><div class="x-card">'+f("rn","name")+f("rm","mob","tel")+f("re","email","email")+f("rp","pwd","password")+f("ren","enr")+'<label class="x-lbl" for="rs">'+t("sbc")+'</label><select class="x-sel" id="rs">'+opts(["Bar Council of Rajasthan"])+'</select><label class="x-lbl" for="rd">'+t("dist")+'</label><select class="x-sel" id="rd">'+opts(DISTS)+'</select><label class="x-lbl" for="rc">'+t("pcourt")+'</label><select class="x-sel" id="rc">'+opts(COURTS)+'</select><label class="x-lbl" for="ra">'+t("acct")+'</label><select class="x-sel" id="ra">'+opts([["ind",t("ind")],["firm",t("firm")],["under",t("under")]])+'</select>'+(S.d.err?'<p class="x-err">'+t("name")+" / "+t("mob")+'</p>':"")+'<button class="x-btn x-g x-full" onclick="doReg()">'+t("create")+"</button></div>"};
+      function doReg(){if(!v("rn")||v("rm").replace(/\D/g,"").length<10)return go("register",{err:1});go("register",{id:"ADV-RJ-"+String(S.idn++).padStart(6,"0"),name:v("rn")})}
+
+      /* ---------- Dashboard ---------- */
+      SCR.dash=function(){var act=CASES.filter(function(c){return c.status!="Closed"}).length,td=on(TODAY);
+        function tile(n,k,go_,g){return '<button class="x-tile'+(g?" x-gold":"")+'" onclick="'+go_+'"><b>'+n+"</b><span>"+t(k)+"</span></button>"}
+        var q=S.q.toLowerCase(),res=q?CASES.filter(function(c){return (c.no+c.cnr+c.title+cl(c.cl).name+cl(c.cl).hi).toLowerCase().indexOf(q)>-1}):[];
+        return '<div class="x-hero"><h2>'+t("hello")+'</h2><p>'+t("todayIs")+'</p></div><input class="x-in" id="dq" placeholder="'+t("srch")+'" value="'+esc(S.q)+'" oninput="S.q=this.value;render();var e=document.getElementById(\'dq\');e.focus();e.setSelectionRange(99,99)">'+(q?wrap(res.length,res.map(caseCard).join("")):"")+
+        '<div class="x-grid">'+tile(CASES.length,"total","go(\'cases\')")+tile(act,"active","S.fs=\'Active\';go(\'cases\')")+tile(CASES.length-act,"closed","S.fs=\'Closed\';go(\'cases\')")+tile(td.length,"tdy","S.calView=\'day\';S.calDate=TODAY;go(\'cal\')",1)+tile(on(TOM).length,"tmr","S.calView=\'day\';S.calDate=TOM;go(\'cal\')",1)+tile(range(TODAY,addD(TODAY,6)).length,"n7","S.calView=\'week\';go(\'cal\')",1)+tile(CASES.filter(function(c){return c.order}).length,"pord","go(\'cases\')")+tile(CLIENTS.length,"clients","go(\'clients\')")+tile(TASKS.length,"ptask","go(\'dash\',{tasks:1})")+'</div>'+
+        (S.d.tasks?'<div class="x-h2">'+t("ptask")+'</div><div class="x-card"><ul class="x-list">'+TASKS.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+"</ul></div>":"")+
+        '<div class="x-h2">'+t("tdy")+' · '+fd(TODAY)+'</div>'+td.map(caseCard).join("")+
+        '<div class="x-h2">'+t("recent")+'</div><div class="x-card">'+ACT.map(function(a){return '<div class="x-row" style="padding:6px 0;border-bottom:1px solid #eef1f5"><span>'+(S.lang=="hi"?a[2]:a[1])+'</span><span class="x-muted">'+a[0]+"</span></div>"}).join("")+"</div>"};
+
+      /* ---------- Cases ---------- */
+      function L(h,e){return S.lang=="hi"?h:e}
+      SCR.cases=function(){var q=S.q.toLowerCase(),list=CASES.filter(function(c){return (!S.fs||c.status==S.fs)&&(!S.fc||c.court==S.fc)&&(!q||(c.no+c.cnr+c.title+cl(c.cl).name+cl(c.cl).hi).toLowerCase().indexOf(q)>-1)});
+        return '<div class="x-row"><div class="x-h">'+t("cases")+' ('+list.length+')</div><button class="x-btn x-g x-sm" onclick="go(\'addcase\')">+ '+L("केस जोड़ें","Add Case")+'</button></div><input class="x-in" id="cq" placeholder="'+t("srch")+'" value="'+esc(S.q)+'" onchange="S.q=this.value;render()"><div class="x-filt"><select class="x-sel" aria-label="Status" onchange="S.fs=this.value;render()">'+opts([["",L("सभी स्थिति","All status")],["Active",t("active")],["Closed",t("closed")]],S.fs)+'</select><select class="x-sel" aria-label="Court" onchange="S.fc=this.value;render()">'+opts([["",L("सभी न्यायालय","All courts")]].concat(COURTS),S.fc)+"</select></div>"+wrap(list.length,list.map(caseCard).join(""))};
+      SCR.case=function(){var c=CASES.find(function(x){return x.no==S.d.no}),k=cl(c.cl);
+        var rows=[["Case No","केस नंबर",c.no],["CNR","CNR",c.cnr],["Title","शीर्षक",c.title],["Type","प्रकार",c.type],["Client","क्लाइंट",cn(c.cl)],["Mobile","मोबाइल",k.mob],["Opposite Party","विपक्षी पक्ष",c.opp],["Opp. Advocate","विपक्षी अधिवक्ता",c.oppAdv],["Court","न्यायालय",c.court],["District","ज़िला",c.dist],["Judge","न्यायाधीश",c.judge],["Filing Date","दायर तिथि",fd(c.filed)],["Previous Date","पिछली तारीख",fd(c.prev)],["Next Date","अगली तारीख",c.next?fd(c.next)+" · "+c.time:"—"],["Stage","स्टेज",c.stage],["Status","स्थिति",c.status],["Notes","नोट्स",c.notes]];
+        return '<button class="x-back" onclick="go(\'cases\')">'+t("back")+'</button><div class="x-h">'+L("केस ","Case ")+c.no+(isConf(c)?' <span class="x-conf">⚠ '+t("conflict")+"</span>":"")+'</div><div class="x-card"><dl class="x-kv">'+rows.map(function(r){return "<dt>"+L(r[1],r[0])+"</dt><dd>"+esc(r[2])+"</dd>"}).join("")+"</dl></div>"+
+        (S.d.ok?'<div class="x-ok">✅ '+L("अगली तारीख जोड़ी गई, पुराना इतिहास सुरक्षित है।","Next date added; history kept.")+"</div>":"")+
+        (c.status!="Closed"?'<div class="x-card"><div class="x-h2" style="margin-top:0">'+L("अगली सुनवाई तारीख जोड़ें","Add next hearing date")+'</div><div class="x-filt"><input class="x-in" id="nd" type="date" value="'+addD(c.next||TODAY,14)+'" aria-label="Date"><input class="x-in" id="nt" type="time" value="11:00" aria-label="Time"></div><input class="x-in" id="ns" placeholder="'+L("स्टेज (जैसे बहस)","Stage (e.g. Arguments)")+'"><input class="x-in" id="nn" placeholder="'+L("आज की कार्यवाही / नोट","Today\'s proceedings / note")+'"><button class="x-btn x-full" onclick="addNext(\''+c.no+'\')">'+L("सेव करें","Save")+"</button></div>":"")+
+        '<div class="x-h2">'+L("केस टाइमलाइन","Case timeline")+'</div><div class="x-card"><ul class="x-tl">'+(c.next?'<li class="x-next"><b>'+fd(c.next)+" · "+c.time+'</b> <span class="x-st x-pend">'+L("आगामी","Upcoming")+'</span><div class="x-muted">'+esc(c.stage)+"</div></li>":"")+c.hist.slice().reverse().map(function(h){return "<li><b>"+fd(h.d)+'</b><div class="x-muted">'+esc(h.s)+(h.n?" – "+esc(h.n):"")+"</div></li>"}).join("")+"</ul></div>"};
+      function setNext(c,d,tm,st,note){if(c.next)c.hist.push(H(c.next,c.stage,note));c.prev=c.next||c.prev;c.next=d;c.time=tm||"11:00";if(st)c.stage=st}
+      function addNext(no){var c=CASES.find(function(x){return x.no==no});if(!v("nd"))return;setNext(c,v("nd"),v("nt"),v("ns"),v("nn"));ACT.unshift([L("अभी","Now"),"Next date added – Case "+no+" ("+fd(c.next)+")","अगली तारीख जोड़ी – केस "+no]);go("case",{no:no,ok:1})}
+      SCR.addcase=function(){function f(id,lab,type,val){return '<label class="x-lbl" for="'+id+'">'+lab+'</label><input class="x-in" id="'+id+'" type="'+(type||"text")+'" value="'+(val||"")+'">'}
+        return '<button class="x-back" onclick="go(\'cases\')">'+t("back")+'</button><div class="x-h">'+L("नया केस","Add Case")+'</div><div class="x-card">'+f("an",L("केस नंबर","Case No"))+f("acnr","CNR")+f("at",L("शीर्षक","Title"))+f("aty",L("प्रकार","Type"))+'<label class="x-lbl" for="acl">'+L("क्लाइंट","Client")+'</label><select class="x-sel" id="acl">'+opts(CLIENTS.map(function(c){return [c.id,cn(c.id)]}))+"</select>"+f("ao",L("विपक्षी पक्ष","Opposite Party"))+f("aoa",L("विपक्षी अधिवक्ता","Opposite Advocate"))+'<label class="x-lbl" for="aco">'+L("न्यायालय","Court")+'</label><select class="x-sel" id="aco">'+opts(COURTS)+'</select><label class="x-lbl" for="adi">'+L("ज़िला","District")+'</label><select class="x-sel" id="adi">'+opts(DISTS)+"</select>"+f("aj",L("न्यायाधीश","Judge"))+f("af",L("दायर तिथि","Filing date"),"date",TODAY)+f("and",L("अगली तारीख","Next date"),"date","2026-12-10")+f("ant",L("समय","Time"),"time","11:00")+f("ast",L("स्टेज","Stage"),"text","Notice")+f("afe",L("फीस (₹)","Fee (₹)"),"number","20000")+'<label class="x-lbl" for="ano">'+L("नोट्स","Notes")+'</label><textarea class="x-ta" id="ano"></textarea>'+(S.d.err?'<p class="x-err">'+L("केस नंबर और शीर्षक ज़रूरी हैं","Case No and Title are required")+"</p>":"")+'<button class="x-btn x-g x-full" onclick="saveCase()">'+L("केस सेव करें","Save case")+"</button></div>"};
+      function saveCase(){if(!v("an")||!v("at"))return go("addcase",{err:1});var no=v("an");CASES.unshift({no:no,cnr:v("acnr")||"—",title:v("at"),type:v("aty")||"—",cl:+v("acl"),opp:v("ao")||"—",oppAdv:v("aoa")||"—",court:v("aco"),dist:v("adi"),judge:v("aj")||"—",filed:v("af"),prev:"",next:v("and"),time:v("ant")||"11:00",stage:v("ast")||"Notice",status:"Active",fee:+v("afe")||0,order:false,notes:v("ano"),hist:[H(v("af"),"Filing")]});go("case",{no:no})}
+
+      /* ---------- Calendar ---------- */
+      function dayBlock(d){var l=on(d);return '<div class="x-h2">'+fd(d)+(d==TODAY?" · "+L("आज","Today"):d==TOM?" · "+L("कल","Tomorrow"):"")+' <span class="x-muted">('+l.length+")</span></div>"+l.map(caseCard).join("")}
+      SCR.cal=function(){var vw=S.calView,body="",dates;
+        if(vw=="day"){body='<div class="x-row"><button class="x-btn x-o x-sm" onclick="S.calDate=addD(S.calDate,-1);render()" aria-label="Previous day">‹</button><input class="x-in" type="date" style="margin:0;flex:1" value="'+S.calDate+'" onchange="S.calDate=this.value;render()" aria-label="Date"><button class="x-btn x-o x-sm" onclick="S.calDate=addD(S.calDate,1);render()" aria-label="Next day">›</button></div>'+dayBlock(S.calDate);if(!on(S.calDate).length)body+='<p class="x-muted">'+L("इस दिन कोई सुनवाई नहीं","No hearings this day")+"</p>"}
+        else{var end=vw=="week"?addD(TODAY,6):"2026-12-31";dates=[];range(vw=="week"?TODAY:"2026-11-01",end).forEach(function(c){if(dates.indexOf(c.next)<0)dates.push(c.next)});dates.sort();
+          body='<p class="x-sub">'+(vw=="week"?fd(TODAY,1)+" – "+fd(end):L("नवंबर – दिसंबर 2026","November – December 2026"))+"</p>"+wrap(dates.length,dates.map(dayBlock).join(""))}
+        var nConf=CASES.filter(isConf).length;
+        return '<div class="x-h">'+t("cal")+'</div><div class="x-seg">'+[["day",L("दिन","Day")],["week",L("सप्ताह","Week")],["month",L("माह","Month")]].map(function(x){return '<button class="'+(vw==x[0]?"on":"")+'" onclick="S.calView=\''+x[0]+'\';render()">'+x[1]+"</button>"}).join("")+"</div>"+(nConf?'<div class="x-card x-confc"><b>⚠ '+L("टकराव: ","Conflict: ")+"</b>"+L(nConf+" सुनवाई एक ही तारीख और समय पर अलग-अलग न्यायालयों में हैं।",nConf+" hearings share a date and time in different courts.")+"</div>":"")+body};
+
+      /* ---------- Clients ---------- */
+      function fin(id){var cs=CASES.filter(function(c){return c.cl==id}),fee=cs.reduce(function(a,c){return a+c.fee},0),ps=PAYS.filter(function(p){return p.cl==id}),paid=ps.reduce(function(a,p){return a+p.amt},0);return {cs:cs,fee:fee,ps:ps,paid:paid,due:fee-paid}}
+      SCR.clients=function(){return '<div class="x-h">'+t("clients")+" ("+CLIENTS.length+")</div>"+CLIENTS.map(function(k){var f=fin(k.id);return '<div class="x-card x-tap" onclick="go(\'client\',{id:'+k.id+'})"><div class="x-row"><b>'+esc(cn(k.id))+'</b><span class="x-st'+(f.due>0?" x-pend":"")+'">'+(f.due>0?L("बकाया ","Due ")+rs(f.due):L("पूर्ण भुगतान","Paid up"))+'</span></div><div class="x-muted">'+k.mob+" · "+k.city+" · "+f.cs.length+L(" केस"," cases")+"</div></div>"}).join("")};
+      SCR.client=function(){var k=cl(S.d.id),f=fin(k.id);
+        return '<button class="x-back" onclick="go(\'clients\')">'+t("back")+'</button><div class="x-hero"><h2>'+esc(cn(k.id))+"</h2><p>📞 "+k.mob+" · "+k.city+'</p></div><div class="x-grid"><div class="x-tile"><b style="font-size:17px">'+rs(f.fee)+"</b><span>"+L("कुल फीस","Total fee")+'</span></div><div class="x-tile"><b style="font-size:17px">'+rs(f.paid)+"</b><span>"+L("प्राप्त","Paid")+'</span></div><div class="x-tile x-gold"><b style="font-size:17px">'+rs(f.due)+"</b><span>"+L("बकाया","Outstanding")+'</span></div></div><div class="x-h2">'+L("जुड़े केस","Linked cases")+"</div>"+f.cs.map(caseCard).join("")+
+        '<div class="x-h2">'+L("भुगतान","Payments")+'</div><div class="x-card">'+wrap(f.ps.length,f.ps.map(function(p){return '<div class="x-row" style="padding:6px 0;border-bottom:1px solid #eef1f5"><span>'+fd(p.d)+' <span class="x-muted">· '+p.m+"</span></span><b>"+rs(p.amt)+"</b></div>"}).join(""))+"</div>"+
+        (S.d.ok?'<div class="x-ok">✅ '+L("भुगतान जोड़ा गया","Payment added")+"</div>":"")+'<div class="x-card"><div class="x-h2" style="margin-top:0">'+L("भुगतान जोड़ें","Add payment")+'</div><input class="x-in" id="pa" type="number" placeholder="'+L("राशि ₹","Amount ₹")+'" aria-label="Amount"><div class="x-filt"><input class="x-in" id="pd" type="date" value="'+TODAY+'" aria-label="Date"><select class="x-sel" id="pm" aria-label="Mode">'+opts(["Cash","UPI","Bank","Cheque"])+'</select></div><button class="x-btn x-g x-full" onclick="addPay('+k.id+')">'+L("सेव करें","Save")+"</button></div>"};
+      function addPay(id){var a=+v("pa");if(!a)return;PAYS.push({cl:id,amt:a,d:v("pd")||TODAY,m:v("pm")});ACT.unshift([L("अभी","Now"),"Payment "+rs(a)+" received – "+cl(id).name,rs(a)+" भुगतान प्राप्त – "+cl(id).hi]);go("client",{id:id,ok:1})}
+
+      /* ---------- More ---------- */
+      SCR.more=function(){function item(ic,lab,sub,act,soon){return '<div class="x-card'+(act?" x-tap":"")+'"'+(act?' onclick="'+act+'"':"")+'><div class="x-row"><span><b>'+ic+" "+lab+'</b><div class="x-muted">'+sub+"</div></span>"+(soon?'<span class="x-soon">'+L("जल्द आ रहा है","Coming soon")+"</span>":"<span>›</span>")+"</div></div>"}
+        return '<div class="x-h">'+t("more")+"</div>"+item("💬",L("WhatsApp AI सहायक","WhatsApp AI Assistant"),L("चैट से केस, तारीख और फीस","Cases, dates and fees by chat"),"go(\'chat\')")+item("📄",L("दैनिक कोर्ट रिपोर्ट","Daily Court Report"),L("WhatsApp पर रोज़ सुबह","Every morning on WhatsApp"),"go(\'report\')")+item("💎",L("प्लान और कीमत","Plans & pricing"),L("फ्री ट्रायल उपलब्ध","Free trial available"),"go(\'plans\')")+item("🔎",L("कानूनी रिसर्च","Legal Research"),L("AI से निर्णय और धाराएँ","Judgments and sections with AI"),"",1)+item("🗓️","Google Calendar",L("सुनवाई अपने आप सिंक","Auto-sync hearings"),"",1)+'<button class="x-btn x-o x-full" onclick="S.user=null;S.chat=[];go(\'login\')">🚪 '+L("लॉगआउट","Logout")+"</button>"};
+      var EX=["आज मेरे कितने केस हैं?","कल की पूरी कोर्ट लिस्ट भेजो","रामलाल के सभी केस दिखाओ","केस नंबर 125 की अगली तारीख 15 दिसंबर 2026 है","आज की फीस रिपोर्ट भेजो"];
+      function lst(a){return a.map(function(c,i){return (i+1)+". "+L("केस ","Case ")+c.no+" – "+cn(c.cl)+" – "+c.court+(c.time?" – "+c.time:"")}).join("\n")}
+      function reply(q){var s=q.toLowerCase(),m;
+        if(S.pend&&/^(हाँ|हां|yes|confirm|ok)/i.test(s))return confirmDate();
+        if(m=s.match(/(?:केस|case)\s*(?:नंबर|नं\.?|no\.?|number)?\s*(\d+)/)){var c=CASES.find(function(x){return x.no==m[1]}),dm=s.slice(m.index+m[0].length).match(/(\d{1,2})\s*([^\s\d]+)\s*(\d{4})/);
+          if(c&&dm){var mi=MH.indexOf(dm[2]);if(mi<0)mi=ME.findIndex(function(x){return dm[2].indexOf(x.toLowerCase())==0});
+            if(mi>=0){var d=dm[3]+"-"+String(mi+1).padStart(2,"0")+"-"+String(dm[1]).padStart(2,"0");S.pend={no:c.no,d:d};return {html:L("📝 पुष्टि करें:\nकेस: ","📝 Please confirm:\nCase: ")+c.no+" – "+c.title+"\n"+L("न्यायालय: ","Court: ")+c.court+"\n"+L("वर्तमान तारीख: ","Current date: ")+fd(c.next)+"\n"+L("नई अगली तारीख: ","New next date: ")+fd(d),confirm:1}}}
+          if(!c)return {html:L("केस नंबर "+m[1]+" नहीं मिला।","Case "+m[1]+" not found.")}}
+        if(/रामलाल|ramlal/.test(s)){var r=CASES.filter(function(c){return c.cl==1});return {html:L("👤 रामलाल चौधरी के "+r.length+" केस:\n","👤 Ramlal Choudhary – "+r.length+" cases:\n")+r.map(function(c,i){return (i+1)+". "+c.no+" – "+c.title+"\n   "+c.court+"\n   "+L("अगली तारीख: ","Next: ")+fd(c.next)+" · "+c.stage}).join("\n")}}
+        if(/फीस|fee/.test(s)){var tp=PAYS.filter(function(p){return p.d==TODAY}),tot=tp.reduce(function(a,p){return a+p.amt},0),due=CLIENTS.reduce(function(a,k){return a+fin(k.id).due},0);return {html:L("💰 आज की फीस रिपोर्ट – ","💰 Fee report – ")+fd(TODAY)+"\n"+tp.map(function(p,i){return (i+1)+". "+cn(p.cl)+" – "+rs(p.amt)+" ("+p.m+")"}).join("\n")+"\n"+L("आज कुल प्राप्त: ","Received today: ")+rs(tot)+"\n"+L("कुल बकाया (सभी क्लाइंट): ","Total outstanding (all clients): ")+rs(due)}}
+        if(/कल|tomorrow/.test(s)){var tm=on(TOM);return {html:L("📋 कल ("+fd(TOM)+") की कोर्ट लिस्ट – "+tm.length+" केस:\n","📋 Court list for "+fd(TOM)+" – "+tm.length+" cases:\n")+lst(tm)}}
+        if(/आज|today/.test(s)){var td=on(TODAY);return {html:L("📅 आज ("+fd(TODAY)+") आपके "+td.length+" केस हैं:\n","📅 You have "+td.length+" cases today ("+fd(TODAY)+"):\n")+lst(td)+(td.some(isConf)?L("\n⚠ 11:00 पर दो केस अलग न्यायालयों में – टकराव!","\n⚠ Two cases at 11:00 in different courts – conflict!"):"")}}
+        return {html:L("🙏 मैं ये काम कर सकता हूँ। नीचे दिए उदाहरण टैप करें:\n","🙏 Here is what I can do. Tap an example below:\n")+EX.map(function(e){return "• "+e}).join("\n")}}
+      function send(q){q=(q||v("wq")).trim();if(!q)return;S.chat.push({me:1,html:esc(q)});var r=reply(q);if(r)S.chat.push(r);render();var e=document.getElementById("wq");if(e)e.focus()}
+      function confirmDate(){var p=S.pend,c=CASES.find(function(x){return x.no==p.no});S.pend=null;S.chat.forEach(function(m){m.confirm=0});setNext(c,p.d,c.time,"","Date updated via WhatsApp");ACT.unshift([L("अभी","Now"),"WhatsApp: next date "+fd(p.d)+" – Case "+c.no,"WhatsApp: अगली तारीख "+fd(p.d)+" – केस "+c.no]);
+        return {html:L("✅ सफल! केस ","✅ Done! Case ")+c.no+L(" की अगली तारीख "," next date set to ")+fd(p.d)+L(" सेव हो गई।","."  )+"\n"+L("पिछली तारीख: ","Previous date: ")+fd(c.prev)+"\n"+L("टाइमलाइन अपडेट की गई।","Timeline updated.")}}
+      function chatConfirm(ok){if(ok){S.chat.push({me:1,html:L("हाँ, पुष्टि करें","Yes, confirm")});S.chat.push(confirmDate())}else{S.pend=null;S.chat.forEach(function(m){m.confirm=0});S.chat.push({me:1,html:L("रद्द करें","Cancel")},{html:L("❌ रद्द किया गया। कोई बदलाव नहीं हुआ।","❌ Cancelled. Nothing changed.")})}render()}
+      SCR.chat=function(){var msgs=[{html:L("नमस्ते Adv. Sharma जी 🙏 मैं Advocate AI हूँ। अपने केस, तारीख या फीस के बारे में पूछें।","Namaste Adv. Sharma ji 🙏 I'm Advocate AI. Ask about your cases, dates or fees.")}].concat(S.chat);
+        return '<button class="x-back" onclick="go(\'more\')">'+t("back")+'</button><div class="x-wa"><div class="x-wahead"><i>AI</i><div><b>Advocate AI</b><div style="font-size:12px;opacity:.8">online</div></div></div><div class="x-wamsgs" id="msgs" aria-live="polite">'+msgs.map(function(m){return '<div class="x-msg '+(m.me?"me":"bot")+'">'+m.html+(m.confirm?'<div style="display:flex;gap:6px;margin-top:8px"><button class="x-btn x-sm" style="background:#075E54" onclick="chatConfirm(1)">✔ '+L("पुष्टि करें","Confirm")+'</button><button class="x-btn x-o x-sm" onclick="chatConfirm(0)">'+L("रद्द करें","Cancel")+"</button></div>":"")+"</div>"}).join("")+'</div><div class="x-chips">'+EX.map(function(e,i){return '<button class="x-chip" onclick="send(EX['+i+'])">'+e+"</button>"}).join("")+'</div><div class="x-wabar"><input id="wq" placeholder="'+L("संदेश लिखें","Type a message")+'" onkeydown="if(event.key==\'Enter\')send()" aria-label="Message"><button onclick="send()" aria-label="Send">➤</button></div></div>'};
+      SCR.report=function(){var td=on(TODAY),up=range(TOM,addD(TODAY,7)),ds=[];up.forEach(function(c){if(ds.indexOf(c.next)<0)ds.push(c.next)});ds.sort();
+        var txt="⚖️ ADVOCATE AI – DAILY COURT REPORT\n\nToday's Hearings: 29 November\nTotal Cases: "+td.length+"\n"+td.map(function(c,i){return (i+1)+". "+c.no+" – "+cl(c.cl).name+" – "+c.court+" – "+c.time}).join("\n")+"\n\nUpcoming 7 Days\n"+ds.map(function(d){return "\n📅 "+fd(d)+"\n"+on(d).map(function(c){return "• "+c.no+" – "+cl(c.cl).name+" – "+c.court}).join("\n")}).join("\n")+"\n\n— Sent by Advocate AI";
+        return '<button class="x-back" onclick="go(\'more\')">'+t("back")+'</button><div class="x-h">'+L("दैनिक कोर्ट रिपोर्ट","Daily Court Report")+'</div><p class="x-sub">'+L("रोज़ सुबह 7:00 बजे WhatsApp पर (पूर्वावलोकन)","Sent on WhatsApp daily at 7:00 AM (preview)")+'</p><div class="x-wa" style="padding:12px"><pre class="x-pre">'+esc(txt)+"</pre></div>"};
+      SCR.plans=function(){var P=[["Free Trial",L("14 दिन मुफ़्त","14 days free"),L("सभी फीचर आज़माएँ","Try every feature")],["Starter","₹199/month",L("50 केस, कैलेंडर, रिमाइंडर","50 cases, calendar, reminders")],["Professional","₹399/month",L("असीमित केस, क्लाइंट और फीस, दैनिक रिपोर्ट","Unlimited cases, clients & fees, daily report")],["Premium AI","₹699/month",L("WhatsApp AI सहायक + सब कुछ","WhatsApp AI assistant + everything")],["Law Firm","₹1,499/month onwards",L("कई अधिवक्ता, टीम असाइनमेंट","Multiple advocates, team assignment")]];
+        return '<button class="x-back" onclick="go(\'more\')">'+t("back")+'</button><div class="x-h">'+L("प्लान चुनें","Choose a plan")+"</div>"+P.map(function(p,i){return '<div class="x-card x-plan'+(i==3?" x-pop":"")+'"><div class="x-row"><b>'+p[0]+"</b>"+(i==3?'<span class="x-badge">'+L("लोकप्रिय","Popular")+"</span>":"")+'</div><div class="x-price">'+p[1]+'</div><div class="x-muted">'+p[2]+'</div><button class="x-btn x-sm '+(i==3?"x-g":"x-o")+'" style="margin-top:8px" onclick="this.textContent=\'✓ '+L("डेमो में चुना गया","Selected (demo)")+'\'">'+(i==0?L("ट्रायल शुरू करें","Start trial"):L("चुनें","Choose"))+"</button></div>"}).join("")};
+
+      function render(){document.getElementById("langBtn").textContent=S.lang=="hi"?"English":"हिंदी";
+        var nav=document.getElementById("nav"),logged=!!S.user;nav.hidden=!logged;
+        if(logged){var tab={dash:"dash",cases:"cases",case:"cases",addcase:"cases",cal:"cal",clients:"clients",client:"clients",more:"more",chat:"more",report:"more",plans:"more"}[S.scr];
+          nav.innerHTML=[["dash","🏠"],["cases","📁"],["cal","📅"],["clients","👥"],["more","☰"]].map(function(n){return '<button class="'+(tab==n[0]?"on":"")+'" onclick="go(\''+n[0]+'\')"><i>'+n[1]+"</i>"+t(n[0])+"</button>"}).join("")}
+        var f=SCR[S.scr]||SCR.dash;document.getElementById("app").innerHTML=f()+(logged?'<p class="x-foot">Demo prototype – sample data only.</p>':"");
+        if(S.scr=="chat"){var m=document.getElementById("msgs");if(m)m.scrollTop=m.scrollHeight}}
+      render();
+    </script>
+  </body>
+</html>
