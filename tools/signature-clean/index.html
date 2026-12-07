@@ -20,6 +20,42 @@
 <meta name="color-scheme" content="light">
 <link rel="stylesheet" href="/tools/assets/tools.css?v=20261128c">
 <link rel="stylesheet" href="/assets/gg-preview.css?v=20261128p">
+<meta name="color-scheme" content="light">
+<script>document.documentElement.setAttribute("data-theme","light");try{localStorage.setItem("hark-theme","light")}catch(e){}</script>
+<style id="gg-light">
+:root,:root[data-theme]{color-scheme:light}
+.theme-btn{display:none!important}
+html{background:#f4f7fc!important}
+body{background:transparent!important}
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;
+background:radial-gradient(38% 32% at 15% 20%,rgba(10,42,102,.14),transparent 70%),
+radial-gradient(34% 30% at 85% 15%,rgba(245,166,35,.18),transparent 70%),
+radial-gradient(40% 35% at 70% 85%,rgba(22,163,74,.12),transparent 70%),
+radial-gradient(36% 32% at 20% 80%,rgba(124,58,237,.11),transparent 70%);
+animation:ggdrift 28s ease-in-out infinite alternate}
+@keyframes ggdrift{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(3%,-2%) rotate(4deg)}100%{transform:translate(-3%,2%) rotate(-3deg)}}
+@media (prefers-reduced-motion:reduce){body::before{animation:none}}
+</style>
+<style id="gg-wide">
+:root,:root[data-theme]{--page-max:none;--gutter:clamp(12px,1.6vw,24px)}
+.page,.x-top__in,.x-head__in,.x-foot__in{max-width:none!important;width:100%}
+@media (min-width:900px){
+ .x-list:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+ .x-list>*+*{margin-top:0!important}
+ .x-list>.x-ad:empty{display:none}
+ .x-list>:not(.x-card):not(.x-ad:empty){grid-column:1/-1}
+}
+@media (min-width:1400px){
+ .x-list:not([hidden]){grid-template-columns:repeat(3,minmax(0,1fr))}
+ .x-grid,.x-board,.x-news{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+ .x-tiles{grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+@media (min-width:1800px){
+ .x-list:not([hidden]){grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+.x-doc{max-width:1200px!important;margin-inline:auto}
+.x-map{max-height:440px}
+</style>
     <meta property="og:site_name" content="Gopala &amp; Gahlot Group" />
       <meta property="og:locale" content="hi_IN" />
       <meta name="twitter:card" content="summary_large_image" />
