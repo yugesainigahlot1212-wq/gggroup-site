@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="hi" data-lang="hi">
+  <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TP42X7MY44"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-TP42X7MY44');</script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>जन आधार कार्ड कैसे बनवाएँ व अपडेट करें – पूरी गाइड | GG Group</title>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1647714184512959" crossorigin="anonymous"></script>
+    <meta name="description" content="राजस्थान जन आधार कार्ड बनवाने और अपडेट करने की आसान गाइड — पात्रता, मुखिया कौन बनेगा, दस्तावेज़, स्टेप-बाय-स्टेप प्रक्रिया, e-KYC और आम गलतियाँ।" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://gggroup.info/updates/jan-aadhaar-card-guide/" />
+    <meta name="author" content="Gopala &amp; Gahlot Group, Beawar" />
+    <meta name="theme-color" content="#0a2a66" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" />
+    <link rel="stylesheet" href="/hark.css" />
+    <link rel="stylesheet" href="/hark-hero.css" />
+    <style>
+      /* Rajasthan sarkari-portal look: navy base, one bold accent per category. White text on each passes 4.5:1. */
+      :root {
+        --x-navy: #0a2a66; --x-navy-2: #12408f; --x-red: #c8102e;
+        --x-bharti: #b45309; --x-yojana: #15803d; --x-sch: #6b21a8; --x-ngo: #0f766e;
+        --x-elec: #800000; --x-admit: #1d4ed8; --x-portal: #0a2a66; --x-forms: #7c2d12;
+        --x-sso: #3730a3; --x-svc: #0f766e; --x-news: #c8102e; --x-line: #cfd6e4;
+      }
+      :root[data-theme="dark"] { --x-line: #3a4357; }
+      @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --x-line: #3a4357; } }
+      [data-cat~="bharti"] { --x-c: var(--x-bharti); }
+      [data-cat~="yojana"] { --x-c: var(--x-yojana); }
+      [data-cat~="scholarship"] { --x-c: var(--x-sch); }
+      [data-cat~="ngo"] { --x-c: var(--x-ngo); }
+      [data-cat~="election"] { --x-c: var(--x-elec); }
+      [data-cat="admit"] { --x-c: var(--x-admit); }
+      [data-cat="portals"] { --x-c: var(--x-portal); }
+      [data-cat="forms"] { --x-c: var(--x-forms); }
+      [data-cat="sso"] { --x-c: var(--x-sso); }
+      [data-cat="services"] { --x-c: var(--x-svc); }
+      [data-cat="news"] { --x-c: var(--x-news); }
+
+      /* language pairs */
+      :root[data-lang="hi"] .x-en, :root[data-lang="en"] .x-hi { display: none; }
+
+      /* page frame: a denser portal than the default */
+      .page { padding-block: 0 32px; gap: 14px; }
+      .main { gap: 20px; }
+      .x-panel { border: 1px solid var(--x-line); border-radius: var(--r-s); background: var(--fill-primary-on); overflow: hidden; }
+      .x-panel__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; margin: 0; padding: 10px 14px; background: var(--x-c, var(--x-navy)); color: #fff; font: var(--type-label); font-weight: var(--weight-bold); }
+      .x-panel__head small { font: var(--type-tag); opacity: 0.9; font-weight: var(--weight-regular); }
+      .x-panel__body { padding: 14px; display: grid; gap: 12px; }
+      .x-sec { display: grid; gap: 12px; scroll-margin-top: 84px; }
+      .x-sec > .head h2 { font: var(--type-heading); }
+      .x-sec > .head { border-left: 5px solid var(--x-c, var(--x-navy)); padding-left: 12px; }
+
+      /* 1 — top bar */
+      .x-top { background: var(--x-navy); color: #fff; font: var(--type-caption); }
+      .x-top__in { max-width: var(--page-max); margin: 0 auto; padding: 4px var(--gutter); display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; }
+      .x-top a { color: #fff; display: inline-flex; align-items: center; justify-content: center; min-height: var(--tap); min-width: var(--tap); }
+      .x-top__brand { font-weight: var(--weight-bold); font-size: var(--size-meta); }
+      .x-top__sep { opacity: 0.5; }
+      .x-top__spacer { flex: 1; }
+      .x-lang { min-height: var(--tap); padding: 0 12px; border-radius: var(--r-pill); border: 1px solid rgba(255,255,255,0.45); background: none; color: #fff; font: var(--type-tag); cursor: pointer; }
+      .x-lang:hover { background: rgba(255,255,255,0.16); }
+
+      /* 2 — sticky brand header */
+      .x-head { position: sticky; top: 0; z-index: 30; background: var(--fill-primary-on); border-bottom: 3px solid var(--x-navy); }
+      .x-head__in { max-width: var(--page-max); margin: 0 auto; padding: 6px var(--gutter); display: flex; align-items: center; gap: 12px; }
+      .x-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; flex: none; min-height: var(--tap); }
+      .x-logo__mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 8px; background: var(--x-navy); color: #fff; font: var(--type-label); font-weight: var(--weight-bold); letter-spacing: 0.02em; }
+      .x-logo__name { display: block; font: var(--type-label); font-weight: var(--weight-bold); }
+      .x-logo__tag { display: block; font: var(--type-caption); color: var(--text-secondary); }
+      .x-nav { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; margin-left: auto; }
+      .x-nav::-webkit-scrollbar { display: none; }
+      .x-nav a { flex: none; display: inline-flex; align-items: center; justify-content: center; min-height: var(--tap); min-width: var(--tap); padding: 0 10px; border-radius: 6px; font: var(--type-small); text-decoration: none; white-space: nowrap; color: var(--text-primary); }
+      .x-nav a:hover, .x-nav a:focus-visible { background: var(--fill-tertiary); }
+      @media (max-width: 720px) { .x-head__in { flex-wrap: wrap; gap: 6px 12px; } .x-nav { margin-left: 0; width: 100%; } }
+
+      /* 3 — ticker */
+      .x-ticker { display: flex; align-items: stretch; border: 1px solid var(--x-line); border-radius: var(--r-s); overflow: hidden; background: var(--fill-primary-on); }
+      .x-ticker__label { flex: none; display: flex; align-items: center; gap: 8px; padding: 0 14px; background: var(--x-red); color: #fff; font: var(--type-label); font-weight: var(--weight-bold); white-space: nowrap; }
+      .x-ticker__label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #fff; animation: x-blink 1.2s steps(2, start) infinite; }
+      .x-ticker__view { flex: 1; min-width: 0; overflow: hidden; }
+      .x-ticker__track { display: flex; width: max-content; animation: x-scroll 45s linear infinite; }
+      .x-ticker__view:hover .x-ticker__track, .x-ticker__view:focus-within .x-ticker__track { animation-play-state: paused; }
+      .x-ticker__list { display: flex; margin: 0; padding: 0; list-style: none; }
+      .x-ticker__list a { display: flex; align-items: center; min-height: var(--tap); padding: 0 18px; color: var(--text-primary); font: var(--type-small); text-decoration: none; white-space: nowrap; }
+      .x-ticker__list a::before { content: "◆"; margin-right: 10px; color: var(--x-red); font-size: var(--size-caption); }
+      .x-ticker__list a:hover, .x-ticker__list a:focus-visible { text-decoration: underline; }
+      @keyframes x-scroll { to { transform: translateX(-50%); } }
+      @keyframes x-blink { to { visibility: hidden; } }
+
+      /* 4 — intro band */
+      .x-intro { padding: 18px 20px; border-radius: var(--r-m); background-color: var(--x-navy); background-image: linear-gradient(135deg, var(--x-navy), var(--x-navy-2)); color: #fff; border-bottom: 4px solid var(--x-bharti); scroll-margin-top: 84px; }
+      .x-intro h1 { font: var(--type-title); color: #fff; margin: 0 0 6px; }
+      .x-intro p { font: var(--type-small); color: rgba(255,255,255,0.9); }
+      .x-intro__eyebrow { font: var(--type-tag); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 6px; }
+      .x-intro__ctas { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+      .x-cta { display: inline-flex; align-items: center; min-height: var(--tap); padding: 0 18px; border-radius: var(--r-pill); font: var(--type-label); text-decoration: none; background: #fff; color: var(--x-navy); border: 1px solid #fff; }
+      .x-cta--ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,0.6); }
+      .x-cta:hover { opacity: 0.9; }
+
+      /* 5 — tiles */
+      .x-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .x-tile { display: flex; flex-direction: column; justify-content: space-between; gap: 6px; min-height: 96px; padding: 12px 14px; border-radius: var(--r-s); background: var(--x-c, var(--x-navy)); color: #fff; text-decoration: none; box-shadow: inset 0 -4px 0 rgba(0,0,0,0.22); transition: transform var(--dur-quick) var(--ease-out); }
+      .x-tile:hover, .x-tile:focus-visible { transform: translateY(-2px); }
+      .x-tile__icon { font-size: 24px; line-height: 1; }
+      .x-tile__label { font: var(--type-label); font-weight: var(--weight-bold); }
+      .x-tile__count { font: var(--type-tag); opacity: 0.92; }
+      @media (min-width: 560px) { .x-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+      @media (min-width: 860px) { .x-tiles { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+
+      /* 6 — services directory */
+      .x-tools { display: grid; gap: 10px; }
+      .x-search { width: 100%; min-height: 48px; padding: 0 16px; border-radius: var(--r-s); border: 1px solid var(--x-line); background: var(--fill-primary-on); color: var(--text-primary); font: var(--type-body); }
+      .x-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+      .x-tab { min-height: var(--tap); padding: 0 14px; border-radius: 6px; border: 1px solid var(--x-line); background: var(--fill-primary-on); color: var(--text-primary); font: var(--type-small); cursor: pointer; }
+      .x-tab b { font-weight: var(--weight-regular); color: var(--text-secondary); margin-left: 5px; }
+      .x-tab[aria-selected="true"], .x-tab[aria-pressed="true"] { background: var(--x-navy); color: #fff; border-color: var(--x-navy); }
+      .x-tab[aria-selected="true"] b, .x-tab[aria-pressed="true"] b { color: #fff; opacity: 0.85; }
+      .x-count { font: var(--type-caption); color: var(--text-secondary); }
+      .x-grid { display: grid; grid-template-columns: 1fr; gap: 8px; }
+      @media (min-width: 620px) { .x-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      @media (min-width: 980px) { .x-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+      .x-svc { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; border: 1px solid var(--x-line); border-left: 4px solid var(--x-svc); border-radius: 8px; background: var(--fill-primary-on); }
+      .x-svc[hidden] { display: none; }
+      .x-svc__cat { font: var(--type-caption); font-weight: var(--weight-bold); letter-spacing: 0.04em; text-transform: uppercase; color: var(--x-svc); }
+      .x-svc h3 { font: var(--type-body-strong); }
+      .x-svc__en { font: var(--type-caption); color: var(--text-secondary); }
+      .x-svc details summary { cursor: pointer; font: var(--type-caption); color: var(--text-primary); min-height: 28px; display: flex; align-items: center; }
+      .x-svc details ul { margin: 4px 0 0; padding-left: 18px; font: var(--type-caption); color: var(--text-secondary); display: grid; gap: 3px; }
+      .x-svc__fee { margin-top: auto; font: var(--type-caption); color: var(--text-secondary); }
+
+      /* 7 — tracker */
+      .x-tracker { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; counter-reset: x-st; }
+      @media (min-width: 720px) { .x-tracker { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+      .x-tracker li { counter-increment: x-st; display: flex; align-items: center; gap: 8px; min-height: var(--tap); padding: 8px 10px; border: 1px solid var(--x-line); border-top: 3px solid var(--x-navy); border-radius: 8px; font: var(--type-caption); background: var(--fill-tertiary); }
+      .x-tracker li::before { content: counter(x-st); flex: none; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--x-navy); color: #fff; font: var(--type-caption); font-weight: var(--weight-bold); }
+
+      /* 8 — NGO list */
+      .x-ngo { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+      .x-ngo li { display: grid; gap: 2px; padding: 10px 12px; border: 1px solid var(--x-line); border-left: 4px solid var(--x-ngo); border-radius: 8px; font: var(--type-small); }
+      .x-ngo li small { color: var(--text-secondary); }
+      .x-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+      .x-pills span { padding: 3px 10px; border-radius: var(--r-pill); background: var(--fill-tertiary); border: 1px solid var(--x-line); font: var(--type-caption); }
+
+      /* 9 — steps */
+      .x-steps { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 0; padding: 0; list-style: none; }
+      @media (min-width: 720px) { .x-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+      .x-steps li { display: flex; gap: 10px; padding: 12px 14px; border: 1px solid var(--x-line); border-radius: 8px; font: var(--type-small); }
+      .x-steps b { flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 6px; background: var(--x-navy); color: #fff; font: var(--type-small); }
+
+      /* 10 — govt updates */
+      .x-rail { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(250px, 1fr); gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
+      .x-hl { scroll-snap-align: start; display: flex; flex-direction: column; gap: 8px; padding: 14px 16px; border-radius: 8px; border: 1px solid var(--x-line); border-top: 4px solid var(--x-c, var(--x-navy)); background: var(--fill-primary-on); }
+      .x-hl__tags { display: flex; flex-wrap: wrap; gap: 6px; }
+      .x-hl h3 { font: var(--type-body-strong); }
+      .x-hl h3 a { color: var(--text-primary); }
+      .x-hl__days { align-self: flex-start; margin-top: auto; padding: 6px 12px; border-radius: 6px; background: var(--fill-tertiary); border-left: 4px solid var(--x-red); font: var(--type-body-strong); }
+      .x-hl__days small { display: block; font: var(--type-caption); color: var(--text-secondary); font-weight: var(--weight-regular); }
+      .x-tag { display: inline-block; padding: 2px 10px; border-radius: var(--r-pill); background: var(--x-c, var(--x-navy)); color: #fff; font: var(--type-tag); }
+      .x-board { display: grid; grid-template-columns: 1fr; gap: 10px; }
+      @media (min-width: 640px) { .x-board { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      @media (min-width: 1000px) { .x-board { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+      .x-box { display: flex; flex-direction: column; border: 1px solid var(--x-line); border-radius: 8px; overflow: hidden; background: var(--fill-primary-on); }
+      .x-box__head { display: flex; justify-content: space-between; align-items: center; margin: 0; padding: 8px 12px; background: var(--x-c); color: #fff; font: var(--type-label); font-weight: var(--weight-bold); }
+      .x-box__head span { padding: 0 8px; border-radius: var(--r-pill); background: #fff; color: var(--x-c); font: var(--type-tag); font-weight: var(--weight-bold); }
+      .x-box__list { flex: 1; margin: 0; padding: 2px 12px; list-style: none; }
+      .x-box__list li { position: relative; padding: 2px 0 4px 18px; border-bottom: 1px dashed var(--x-line); font: var(--type-small); }
+      .x-box__list li:last-child { border-bottom: 0; }
+      .x-box__list li::before { content: "➜"; position: absolute; left: 0; top: 11px; color: var(--text-secondary); }
+      .x-box__list a { display: inline-flex; align-items: center; min-height: var(--tap); color: var(--text-primary); text-decoration: none; }
+      .x-box__list a:hover, .x-box__list a:focus-visible { text-decoration: underline; }
+      .x-box__date { color: var(--text-secondary); white-space: nowrap; font: var(--type-caption); }
+      .x-new { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 4px; background: var(--x-red); color: #fff; font: var(--type-caption); font-weight: var(--weight-bold); letter-spacing: 0.04em; animation: x-pulse 1.4s ease-out infinite; }
+      .x-new[hidden] { display: none; }
+      @keyframes x-pulse { 0% { box-shadow: 0 0 0 0 rgba(200,16,46,0.55); } 70%, 100% { box-shadow: 0 0 0 7px rgba(200,16,46,0); } }
+      .x-box__foot { padding: 0 12px; border-top: 1px solid var(--x-line); }
+      .x-box__all { min-height: var(--tap); min-width: var(--tap); padding: 0 4px; border: 0; background: none; color: var(--text-primary); font: var(--type-small); text-decoration: underline; cursor: pointer; }
+      .x-list > * + * { margin-top: 10px; }
+      .x-list > .x-ad { margin-top: 0; }
+      .x-list[hidden] { display: none; }
+      .x-card { padding: 14px 16px; border-radius: 8px; background: var(--fill-tertiary); border: 1px solid var(--x-line); border-left: 5px solid var(--x-c, var(--x-navy)); }
+      .x-card[hidden] { display: none; }
+      .x-card__tags { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 6px; }
+      .x-card h3 { font: var(--type-body-strong); margin-bottom: 4px; }
+      .x-card__sum { color: var(--text-secondary); font: var(--type-small); margin-bottom: 10px; }
+      .x-more > summary { list-style: none; width: fit-content; }
+      .x-more > summary::-webkit-details-marker { display: none; }
+      .x-more .x-close, .x-more[open] .x-open { display: none; }
+      .x-more[open] .x-close { display: inline; }
+      .x-points { margin: 12px 0 0; padding-left: 20px; display: grid; gap: 5px; font: var(--type-small); }
+      .x-facts { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; margin: 12px 0 0; font: var(--type-small); }
+      .x-facts dt { color: var(--text-secondary); }
+      .x-facts dd { margin: 0; overflow-wrap: anywhere; }
+      .x-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+      .x-btn { display: inline-flex; align-items: center; min-height: var(--tap); padding: 0 14px; border-radius: 6px; border: 1px solid var(--x-navy); background: var(--x-navy); color: #fff; font: var(--type-small); text-decoration: none; cursor: pointer; }
+      .x-btn--ghost { background: var(--fill-primary-on); color: var(--text-primary); border-color: var(--x-line); }
+      .x-btn:hover { opacity: 0.9; }
+      .x-btn--wa { background: var(--x-yojana); border-color: var(--x-yojana); color: #fff; font-weight: var(--weight-bold); }
+      .x-wa-cta { margin: 12px 0 0; }
+      .x-wa-cta .x-btn { min-height: 48px; padding: 0 20px; font: var(--type-label); font-weight: var(--weight-bold); }
+      .x-chip { display: inline-block; padding: 3px 10px; border-radius: var(--r-pill); border: 1px solid var(--x-line); background: var(--fill-primary-on); font: var(--type-caption); }
+      .x-chip--due { border-color: var(--x-red); color: #fff; background: var(--x-red); }
+      .x-chip.is-gone { text-decoration: line-through; }
+      .x-ad { height: 0; }
+      .x-strip { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+      .x-strip li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; padding: 8px 12px; border: 1px solid var(--x-line); border-left: 4px solid var(--x-red); border-radius: 8px; font: var(--type-small); }
+      .x-strip li[hidden] { display: none; }
+      .x-strip small { display: block; color: var(--text-secondary); font: var(--type-caption); }
+      .x-strip a { min-height: var(--tap); display: inline-flex; align-items: center; }
+      .x-dl dd a { display: inline-flex; align-items: center; min-height: var(--tap); min-width: var(--tap); }
+
+      /* tables */
+      .x-table-wrap { overflow-x: auto; border: 1px solid var(--x-line); border-radius: 8px; }
+      .x-table { width: 100%; border-collapse: collapse; font: var(--type-small); }
+      .x-table th, .x-table td { padding: 8px 12px; border-bottom: 1px solid var(--x-line); border-right: 1px solid var(--x-line); text-align: left; vertical-align: middle; }
+      .x-table tr > :last-child { border-right: 0; }
+      .x-table tbody tr:last-child > * { border-bottom: 0; }
+      .x-table thead th { background: var(--x-c, var(--x-navy)); color: #fff; font: var(--type-label); font-weight: var(--weight-bold); }
+      .x-table tbody tr:nth-child(even) { background: var(--fill-tertiary); }
+      .x-table .x-sn { width: 3.5em; text-align: center; color: var(--text-secondary); }
+      .x-table thead th.x-sn { color: #fff; }
+      .x-table .x-act { width: 1%; white-space: nowrap; }
+      .x-mini { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 4px; background: var(--fill-tertiary); border: 1px solid var(--x-line); font: var(--type-caption); }
+
+      /* 11 — news */
+      .x-news { display: grid; grid-template-columns: 1fr; gap: 10px; }
+      @media (min-width: 680px) { .x-news { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      @media (min-width: 1000px) { .x-news { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+      .x-note { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; border: 1px solid var(--x-line); border-top: 4px solid var(--x-navy); border-radius: 8px; background: var(--fill-primary-on); }
+      .x-note--alert { border-top-color: var(--x-red); }
+      .x-note--gold { border-top-color: var(--x-bharti); }
+      .x-note__tag { align-self: flex-start; padding: 2px 10px; border-radius: var(--r-pill); background: var(--x-navy); color: #fff; font: var(--type-tag); }
+      .x-note--alert .x-note__tag { background: var(--x-red); }
+      .x-note--gold .x-note__tag { background: var(--x-bharti); }
+      .x-note h3 { font: var(--type-body-strong); }
+      .x-note__sub { font: var(--type-small); color: var(--text-secondary); }
+      .x-note ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; font: var(--type-small); }
+      .x-note__date { font: var(--type-caption); color: var(--text-secondary); }
+      .x-note .x-btn { margin-top: auto; align-self: flex-start; }
+
+      /* 12 — team */
+      .x-team { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      @media (min-width: 720px) { .x-team { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+      .x-member { display: grid; gap: 4px; justify-items: start; padding: 12px 14px; border: 1px solid var(--x-line); border-radius: 8px; }
+      .x-avatar { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--x-navy); color: #fff; font: var(--type-small); font-weight: var(--weight-bold); }
+      .x-member h3 { font: var(--type-body-strong); }
+      .x-member__role { font: var(--type-caption); color: var(--text-secondary); }
+
+      /* 13 — about */
+      .x-brand { font: var(--type-label); font-weight: var(--weight-bold); letter-spacing: 0.06em; color: var(--x-navy); }
+      :root[data-theme="dark"] .x-brand { color: #9db7ef; }
+      @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .x-brand { color: #9db7ef; } }
+      .x-why { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      @media (min-width: 860px) { .x-why { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+      .x-why div { padding: 12px 14px; border: 1px solid var(--x-line); border-left: 4px solid var(--x-navy); border-radius: 8px; }
+      .x-why h3 { font: var(--type-body-strong); margin-bottom: 3px; }
+      .x-why p { font: var(--type-small); color: var(--text-secondary); }
+      .x-dl { display: grid; gap: 8px; margin: 0; }
+      .x-dl dt { font: var(--type-caption); color: var(--text-secondary); }
+      .x-dl dd { margin: 0; font: var(--type-body-strong); }
+      .x-trust { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+      .x-trust > span { padding: 3px 12px; border-radius: var(--r-pill); border: 1px solid rgba(255,255,255,0.45); background-color: var(--x-navy); color: #fff; font: var(--type-tag); }
+      .x-trust > span span, .x-trust b { color: #fff; background: none; }
+      .x-trust b { font-weight: var(--weight-bold); }
+      .x-map { display: block; width: 100%; aspect-ratio: 16 / 9; min-height: 240px; border: 1px solid var(--x-line); border-radius: var(--r-s); }
+
+      /* 15 — footer */
+      .x-foot { border-top: 3px solid var(--x-navy); background: var(--fill-tertiary); }
+      .x-foot__in { max-width: var(--page-max); margin: 0 auto; padding: 18px var(--gutter) 28px; display: grid; gap: 10px; }
+      .x-foot nav { display: flex; flex-wrap: wrap; gap: 4px 6px; }
+      .x-foot nav a { display: inline-flex; align-items: center; min-height: var(--tap); padding: 0 10px; border-radius: 6px; font: var(--type-small); }
+      .x-foot p { font: var(--type-caption); color: var(--text-secondary); }
+      .x-foot__brand { font: var(--type-label); font-weight: var(--weight-bold); color: var(--text-primary); }
+
+      @media (prefers-reduced-motion: reduce) {
+        .x-ticker__track, .x-new, .x-ticker__label::before, .x-tile { animation: none; transition: none; }
+        .x-ticker__view { overflow-x: auto; }
+        .x-ticker__list[aria-hidden="true"] { display: none; }
+      }
+    </style>
+    <style id="gg-guides-css">
+.ga-doc{max-width:860px;min-width:0}
+.ga-doc h1{font-size:clamp(24px,4.2vw,34px);line-height:1.3;color:#0a2a66;margin:6px 0 10px}
+.ga-meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:#55607a;margin:0 0 14px}
+.ga-meta b{color:#0a2a66}
+.ga-doc h2{font-size:clamp(19px,3vw,23px);line-height:1.35;color:#0a2a66;margin:30px 0 10px;padding-top:6px;border-top:1px solid #e3e8f2}
+.ga-doc h3{font-size:16.5px;color:#0a2a66;margin:16px 0 4px}
+.ga-doc p,.ga-doc li{font-size:16.5px;line-height:1.8;color:#1d2840}
+.ga-doc ul,.ga-doc ol{padding-left:22px}
+.ga-doc li{margin:4px 0}
+.ga-doc a{color:#12408f;text-decoration:underline}
+.ga-toc{border:1px solid #cfd6e4;border-radius:12px;background:#f5f8fe;padding:12px 16px;margin:16px 0}
+.ga-toc b{display:block;color:#0a2a66;margin-bottom:4px}
+.ga-toc ol{margin:0;padding-left:20px}
+.ga-toc li{font-size:15px;line-height:1.6}
+.ga-tbl{overflow-x:auto;margin:10px 0;border:1px solid #cfd6e4;border-radius:12px;background:#fff}
+.ga-tbl table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
+.ga-tbl th,.ga-tbl td{padding:9px 12px;border-bottom:1px solid #e3e8f2;text-align:left;vertical-align:top;line-height:1.55}
+.ga-tbl th{background:#0a2a66;color:#fff;font-weight:700}
+.ga-faq h3{margin-top:14px}
+.ga-faq p{margin:2px 0 8px}
+.ga-note{font-size:14px!important;color:#55607a!important;border-left:4px solid #f5a623;background:#fffaf0;padding:10px 12px;border-radius:8px}
+.ga-rel{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-top:8px}
+@media(min-width:700px){.ga-rel{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.ga-card{display:flex;flex-direction:column;gap:6px;padding:14px;border:1px solid #cfd6e4;border-left:4px solid #0a2a66;border-radius:12px;background:#fff;text-decoration:none!important;color:inherit;min-width:0}
+.ga-card b{color:#0a2a66;font-size:16px;line-height:1.35}
+.ga-card small{color:#3b4660;font-size:13.5px;line-height:1.5}
+.ga-card:hover{box-shadow:0 6px 16px rgba(10,42,102,.12)}
+.ga-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media(min-width:760px){.ga-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1200px){.ga-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.ga-cta{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:12px;background:#0a2a66;color:#fff!important;font-weight:700;text-decoration:none!important}
+.x-nav a[data-gg="guides-nav"]{background:#eafaf0;color:#15803d;font-weight:700}
+</style>
+  <meta name="color-scheme" content="light">
+<script>document.documentElement.setAttribute("data-theme","light");try{localStorage.setItem("hark-theme","light")}catch(e){}</script>
+<style id="gg-light">
+:root,:root[data-theme]{color-scheme:light}
+.theme-btn{display:none!important}
+html{background:#f4f7fc!important}
+body{background:transparent!important}
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;
+background:radial-gradient(38% 32% at 15% 20%,rgba(10,42,102,.14),transparent 70%),
+radial-gradient(34% 30% at 85% 15%,rgba(245,166,35,.18),transparent 70%),
+radial-gradient(40% 35% at 70% 85%,rgba(22,163,74,.12),transparent 70%),
+radial-gradient(36% 32% at 20% 80%,rgba(124,58,237,.11),transparent 70%);
+animation:ggdrift 28s ease-in-out infinite alternate}
+@keyframes ggdrift{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(3%,-2%) rotate(4deg)}100%{transform:translate(-3%,2%) rotate(-3deg)}}
+@media (prefers-reduced-motion:reduce){body::before{animation:none}}
+</style>
+<style id="gg-wide">
+:root,:root[data-theme]{--page-max:none;--gutter:clamp(12px,1.6vw,24px)}
+.page,.x-top__in,.x-head__in,.x-foot__in{max-width:none!important;width:100%}
+@media (min-width:900px){
+ .x-list:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+ .x-list>*+*{margin-top:0!important}
+ .x-list>.x-ad:empty{display:none}
+ .x-list>:not(.x-card):not(.x-ad:empty){grid-column:1/-1}
+}
+@media (min-width:1400px){
+ .x-list:not([hidden]){grid-template-columns:repeat(3,minmax(0,1fr))}
+ .x-grid,.x-board,.x-news{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+ .x-tiles{grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+@media (min-width:1800px){
+ .x-list:not([hidden]){grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+.x-doc{max-width:1200px!important;margin-inline:auto}
+.x-map{max-height:440px}
+</style>
+    <meta property="og:type" content="website" />
+      <meta property="og:site_name" content="Gopala &amp; Gahlot Group" />
+      <meta property="og:locale" content="hi_IN" />
+      <meta property="og:title" content="जन आधार कार्ड कैसे बनवाएँ व अपडेट करें – पूरी गाइड | GG Group" />
+      <meta property="og:description" content="राजस्थान जन आधार कार्ड बनवाने और अपडेट करने की आसान गाइड — पात्रता, मुखिया कौन बनेगा, दस्तावेज़, स्टेप-बाय-स्टेप प्रक्रिया, e-KYC और आम गलतियाँ।" />
+      <meta property="og:url" content="https://gggroup.info/updates/jan-aadhaar-card-guide/" />
+      <meta property="og:image" content="https://gggroup.info/gg-hero.jpg" />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:title" content="जन आधार कार्ड कैसे बनवाएँ व अपडेट करें – पूरी गाइड | GG Group" />
+      <meta name="twitter:description" content="राजस्थान जन आधार कार्ड बनवाने और अपडेट करने की आसान गाइड — पात्रता, मुखिया कौन बनेगा, दस्तावेज़, स्टेप-बाय-स्टेप प्रक्रिया, e-KYC और आम गलतियाँ।" />
+      <meta name="twitter:image" content="https://gggroup.info/gg-hero.jpg" />
+  </head>
+  <body>
+    <div class="x-top">
+      <div class="x-top__in">
+        <span class="x-top__brand">Gopala &amp; Gahlot Group</span>
+        <span class="x-top__sep">•</span><span>ब्यावर</span>
+        <span class="x-top__sep">•</span>
+        <a href="https://wa.me/919024410157" target="_blank" rel="noopener">WhatsApp 90244 10157</a>
+        <span class="x-top__sep">•</span>
+        <a href="https://www.instagram.com/gopala_and_gahlotgroup/" target="_blank" rel="noopener">Instagram</a>
+        <span class="x-top__sep">•</span>
+        <a href="https://www.facebook.com/Gahlotemitra" target="_blank" rel="noopener">Facebook</a>
+        <span class="x-top__sep">•</span>
+        <a href="https://whatsapp.com/channel/0029VbEd72zIyPtUqUbJSU1D" target="_blank" rel="noopener"><span class="x-hi">WhatsApp चैनल</span><span class="x-en">WhatsApp channel</span></a>
+        <span class="x-top__sep">•</span>
+        <span><span class="x-hi">अंतिम अपडेट: 25 नवंबर 2026</span><span class="x-en">Last updated: 25 November 2026</span></span>
+        <span class="x-top__spacer"></span>
+        <button class="x-lang" type="button" id="langBtn" aria-label="Switch language / भाषा बदलें"><span class="x-hi"><b>हिन्दी</b> / English</span><span class="x-en">हिन्दी / <b>English</b></span></button>
+      </div>
+    </div>
+    <header class="x-head">
+      <div class="x-head__in">
+        <a class="x-logo" href="/#home">
+          <span class="x-logo__mark" aria-hidden="true">GG</span>
+          <span>
+            <span class="x-logo__name">Gopala &amp; Gahlot Group</span>
+            <span class="x-logo__tag"><span class="x-hi">ई-मित्र · CSC · NGO सेवाएँ</span><span class="x-en">e-Mitra · CSC · NGO services</span></span>
+          </span>
+        </a>
+        <nav class="x-nav" aria-label="मुख्य मेन्यू">
+          <a href="/#home"><span class="x-hi">होम</span><span class="x-en">Home</span></a>
+          <a href="/tools/" data-gg="tools-nav"><span class="x-hi">टूल्स</span><span class="x-en">Tools</span></a>
+          <a href="/yojana/" data-gg="yojana-nav"><span class="x-hi">योजनाएँ</span><span class="x-en">Schemes</span></a>
+          <a href="/updates/" data-gg="guides-nav"><span class="x-hi">गाइड</span><span class="x-en">Guides</span></a>
+          <a href="/#updates"><span class="x-hi">सरकारी अपडेट</span><span class="x-en">Govt updates</span></a>
+          <a href="/#news"><span class="x-hi">ताज़ा खबरें</span><span class="x-en">News</span></a>
+          <a href="/#services"><span class="x-hi">सेवाएँ</span><span class="x-en">Services</span></a>
+          <a href="/#track"><span class="x-hi">आवेदन स्थिति</span><span class="x-en">Track</span></a>
+          <a href="/#team"><span class="x-hi">टीम</span><span class="x-en">Team</span></a>
+          <a href="/#about"><span class="x-hi">हमारे बारे में</span><span class="x-en">About</span></a>
+          <a href="/#contact"><span class="x-hi">संपर्क</span><span class="x-en">Contact</span></a>
+        </nav>
+      </div>
+    </header>
+    
+    <div class="page" id="top">
+      <main class="main">
+        <article class="section ga-doc" id="guide">
+          <p class="head__eyebrow"><a href="/">होम</a> › <a href="/updates/">गाइड</a></p>
+          <h1>जन आधार कार्ड कैसे बनवाएँ और अपडेट करें — पूरी गाइड (राजस्थान)</h1>
+          <p class="ga-meta"><span>✍️ लेखक: <b>Gopala &amp; Gahlot Group, Beawar</b></span><span>🗓️ अंतिम अपडेट: <b><time datetime="2026-12-15">15 दिसंबर 2026</time></b></span></p>
+          <p>राजस्थान में लगभग हर सरकारी योजना का दरवाज़ा अब <b>जन आधार कार्ड</b> से खुलता है। पेंशन हो, छात्रवृत्ति हो, राशन हो, मुख्यमंत्री आयुष्मान आरोग्य योजना हो या किसी भर्ती का फॉर्म — पोर्टल सबसे पहले जन आधार नंबर ही माँगता है। फिर भी हमारे ई-मित्र काउंटर पर रोज़ ऐसे परिवार आते हैं जिनका जन आधार या तो बना ही नहीं, या उसमें किसी सदस्य का नाम, जन्म तारीख, बैंक खाता या मोबाइल नंबर गलत है। नतीजा यह कि योजना का पैसा अटक जाता है या फॉर्म रिजेक्ट हो जाता है।</p>
+<p>इस गाइड में हम अपने रोज़ के अनुभव से, आसान भाषा में बता रहे हैं कि जन आधार क्या है, परिवार का मुखिया कौन बनता है, कौन-से दस्तावेज़ तैयार रखें, नया जन आधार कैसे बनता है, बाद में उसमें बदलाव कैसे होता है, और वे कौन-सी गलतियाँ हैं जिनकी वजह से सबसे ज़्यादा परेशानी होती है।</p>
+          <nav class="ga-toc" aria-label="इस गाइड में"><b>इस गाइड में</b><ol><li><a href="#s1">जन आधार कार्ड क्या है और यह क्यों ज़रूरी है</a></li><li><a href="#s2">जन आधार किसे मिल सकता है</a></li><li><a href="#s3">परिवार का मुखिया कौन बनेगा</a></li><li><a href="#s4">नया जन आधार बनवाने के लिए ज़रूरी दस्तावेज़</a></li><li><a href="#s5">नया जन आधार बनवाने की प्रक्रिया — स्टेप बाय स्टेप</a></li><li><a href="#s6">जन आधार में अपडेट या संशोधन कैसे करें</a></li><li><a href="#s7">e-KYC क्यों ज़रूरी है</a></li><li><a href="#s8">सबसे आम गलतियाँ — इनसे बचें</a></li><li><a href="#s9">स्टेटस कैसे देखें और कार्ड कैसे डाउनलोड करें</a></li><li><a href="#s10">ब्यावर में हम कैसे मदद करते हैं</a></li><li><a href="#faq">अक्सर पूछे जाने वाले सवाल</a></li></ol></nav>
+          <h2 id="s1">जन आधार कार्ड क्या है और यह क्यों ज़रूरी है</h2>
+<p>जन आधार राजस्थान सरकार का <b>परिवार पहचान कार्ड</b> है। आधार कार्ड एक व्यक्ति की पहचान है, जबकि जन आधार पूरे परिवार को एक इकाई के रूप में पहचानता है। सफल सत्यापन के बाद परिवार को <b>10 अंकों की परिवार पहचान संख्या</b> और परिवार के हर सदस्य को <b>11 अंकों की व्यक्तिगत पहचान संख्या</b> मिलती है। यह व्यवस्था राजस्थान जन आधार प्राधिकरण अधिनियम, 2020 के तहत चलती है।</p>
+<p>इसका सबसे बड़ा फायदा यह है कि परिवार की जानकारी — सदस्य, उम्र, आय, जाति, बैंक खाता, निवास — एक ही जगह दर्ज रहती है। जब आप किसी योजना में आवेदन करते हैं तो पोर्टल यही जानकारी अपने-आप उठा लेता है, और योजना का पैसा (DBT) सीधे उस बैंक खाते में आता है जो जन आधार में जुड़ा है। इसलिए जन आधार में गलत जानकारी का मतलब है हर योजना में गलत जानकारी।</p>
+<h2 id="s2">जन आधार किसे मिल सकता है</h2>
+<ul>
+<li>राजस्थान में रहने वाला हर परिवार। आधिकारिक FAQ के अनुसार "निवासी" वह है जो कम से कम 6 महीने से राज्य में रह रहा हो।</li>
+<li>राज्य सरकार के वे कर्मचारी और पेंशनर भी, जो राज्य से बाहर रहते या काम करते हैं।</li>
+<li>5 साल से ऊपर के हर सदस्य का आधार कार्ड ज़रूरी है। 5 साल या उससे छोटे बच्चे के लिए जन्म प्रमाण पत्र चलता है।</li>
+</ul>
+<p>एक व्यक्ति का नाम एक ही जन आधार परिवार में होना चाहिए। शादी के बाद बेटी का नाम मायके के जन आधार से ससुराल के जन आधार में जाता है — इसके लिए "सदस्य स्थानांतरण" (transfer) की सुविधा है, नया अलग नामांकन नहीं।</p>
+<h2 id="s3">परिवार का मुखिया कौन बनेगा</h2>
+<p>जन आधार में मुखिया तय करने का नियम साफ़ है और यह बहुत से लोगों को पहली बार पता चलता है:</p>
+<ol>
+<li>परिवार की <b>18 साल या उससे ज़्यादा उम्र की महिला</b> मुखिया बनती है।</li>
+<li>अगर परिवार में ऐसी कोई महिला नहीं है, तो <b>21 साल या उससे ज़्यादा उम्र का पुरुष</b> मुखिया बन सकता है।</li>
+<li>अगर दोनों में से कोई नहीं है, तो परिवार का <b>सबसे बड़ी उम्र का सदस्य</b> मुखिया बनता है।</li>
+</ol>
+<p>मुखिया का <b>बैंक खाता</b> जन आधार में ज़रूरी है, क्योंकि ज़्यादातर योजनाओं का पैसा इसी खाते में आता है। इसलिए ऐसा खाता दें जो चालू हो, जिसमें KYC पूरी हो और जिसका नाम आधार से मिलता हो।</p>
+<h2 id="s4">नया जन आधार बनवाने के लिए ज़रूरी दस्तावेज़</h2>
+<ul>
+<li><b>आधार कार्ड</b> — मुखिया और 5 साल से ऊपर के सभी सदस्यों का।</li>
+<li><b>जन्म प्रमाण पत्र</b> — 5 साल या उससे छोटे बच्चों के लिए (साथ में पासपोर्ट साइज़ फोटो, अगर e-KYC जन्म प्रमाण पत्र से हो रही है)।</li>
+<li><b>मुखिया का बैंक खाता</b> — पासबुक का पहला पेज, बैंक स्टेटमेंट या कैंसल चेक।</li>
+<li><b>उम्र / जन्म तारीख का प्रमाण</b> — जन्म प्रमाण पत्र या 10वीं की मार्कशीट।</li>
+<li><b>पते का प्रमाण</b> — आधार, मूल निवास प्रमाण पत्र, बिजली या पानी का बिल।</li>
+<li><b>आय की स्व-घोषणा</b> और जहाँ लागू हो वहाँ आय के कागज़।</li>
+<li>सभी सदस्यों की <b>रंगीन फोटो</b>।</li>
+<li>लघु या सीमांत किसान हैं तो ज़मीन से जुड़े कागज़; जाति लागू हो तो जाति प्रमाण पत्र।</li>
+</ul>
+<p>सबसे ज़रूरी है <b>चालू मोबाइल नंबर</b>, जो आधार से जुड़ा हो, क्योंकि प्रमाणीकरण के लिए OTP उसी पर आता है।</p>
+<h2 id="s5">नया जन आधार बनवाने की प्रक्रिया — स्टेप बाय स्टेप</h2>
+<p>नामांकन दो तरह से हो सकता है: परिवार का कोई भी वयस्क सदस्य अपनी <b>SSO ID</b> से लॉगिन करके जन आधार ऐप खोले, या नज़दीकी <b>ई-मित्र केंद्र</b> पर जाए। दोनों में प्रक्रिया लगभग एक जैसी है:</p>
+<ol>
+<li>जन आधार पोर्टल पर "नया नामांकन" चुनें और प्रस्तावित मुखिया का आधार नंबर डालें।</li>
+<li>आधार OTP या बायोमेट्रिक से मुखिया का प्रमाणीकरण (e-KYC) करें। नाम, जन्म तारीख, लिंग और फोटो आधार से अपने-आप आ जाते हैं।</li>
+<li>मुखिया की बाकी जानकारी भरें — पता, बैंक खाता, आय, जाति, शिक्षा आदि। नाम और पता <b>हिंदी और अंग्रेज़ी दोनों</b> में भरे जाते हैं, इसलिए स्पेलिंग ध्यान से देखें।</li>
+<li>एक-एक करके परिवार के बाकी सदस्य जोड़ें और 5 साल से ऊपर के हर सदस्य की e-KYC करें।</li>
+<li>सभी दस्तावेज़ साफ़ स्कैन करके अपलोड करें और फॉर्म जमा करें। रसीद / आवेदन नंबर संभालकर रखें।</li>
+<li>आवेदन का ज़रूरत अनुसार <b>दो स्तर पर सत्यापन</b> होता है। सत्यापन पूरा होने पर परिवार की 10 अंकों की ID और सदस्यों की 11 अंकों की ID जारी होती है।</li>
+<li>इसके बाद ई-जन आधार कार्ड पोर्टल से डाउनलोड करके प्रिंट किया जा सकता है।</li>
+</ol>
+<h2 id="s6">जन आधार में अपडेट या संशोधन कैसे करें</h2>
+<p>परिवार की स्थिति बदलती रहती है — बच्चा पैदा होता है, बहू आती है, किसी सदस्य का निधन हो जाता है, बैंक खाता बदलता है। ऐसे में जन आधार को समय पर अपडेट करवाना ज़रूरी है:</p>
+<ul>
+<li><b>नया सदस्य जोड़ना:</b> नवजात के लिए जन्म प्रमाण पत्र; बहू के लिए उसे मायके के जन आधार से "ट्रांसफर" करवाना बेहतर रहता है।</li>
+<li><b>सदस्य हटाना:</b> मृत्यु होने पर मृत्यु प्रमाण पत्र के साथ; परिवार से अलग होने पर "परिवार विभाजन" (split) का विकल्प।</li>
+<li><b>नाम, जन्म तारीख, लिंग:</b> ये e-KYC से आधार के अनुसार आते हैं। आधार में ही गलती है तो पहले आधार ठीक करवाएँ, फिर जन आधार में दोबारा e-KYC करें।</li>
+<li><b>बैंक खाता और मोबाइल:</b> संशोधन में बदले जा सकते हैं। खाता बदलने के बाद पुराना खाता बंद करने से पहले देख लें कि नया खाता सत्यापित हो चुका है।</li>
+<li><b>जाति और मूल निवास:</b> आधिकारिक FAQ के अनुसार ई-मित्र से जारी डिजिटल जाति व मूल निवास प्रमाण पत्र अपने-आप जन आधार में अपडेट हो जाते हैं। इसलिए ये प्रमाण पत्र ई-मित्र से ही बनवाएँ।</li>
+<li><b>राशन कार्ड / NFSA:</b> ये जानकारी जन आधार में खाद्य विभाग से आती है; जन आधार में सीधे नहीं बदली जाती। इसके लिए हमारी <a href="/updates/ration-card-naam-jodna-rajasthan/">राशन कार्ड में नाम जोड़ने की गाइड</a> देखें।</li>
+</ul>
+<h2 id="s7">e-KYC क्यों ज़रूरी है</h2>
+<p>जन आधार में e-KYC का मतलब है कि हर सदस्य का आधार से प्रमाणीकरण हो चुका है। आधिकारिक नियम के अनुसार मुखिया और 5 साल से ऊपर के सभी सदस्यों की आधार e-KYC अनिवार्य है। 5 साल से छोटे बच्चों की e-KYC राजस्थान में जारी जन्म प्रमाण पत्र से होती है। जिस सदस्य की e-KYC बाकी है, उसके नाम पर कई योजनाओं में आवेदन नहीं हो पाता या भुगतान रुक जाता है। e-KYC अपनी SSO ID से "फैमिली e-KYC" विकल्प में या ई-मित्र पर करवाई जा सकती है।</p>
+<h2 id="s8">सबसे आम गलतियाँ — इनसे बचें</h2>
+<ol>
+<li><b>आधार और बैंक में नाम की स्पेलिंग अलग होना।</b> DBT का पैसा अटकने की सबसे बड़ी वजह यही है। जन आधार भरने से पहले आधार, पासबुक और मार्कशीट में नाम मिला लें।</li>
+<li><b>किसी और का मोबाइल नंबर देना।</b> बाद में OTP उसी पर जाएगा और हर काम के लिए उस व्यक्ति को ढूँढना पड़ेगा।</li>
+<li><b>बंद या बिना KYC वाला बैंक खाता।</b> खाता चालू रखें और उसमें आधार सीडिंग करवाएँ।</li>
+<li><b>एक व्यक्ति का नाम दो परिवारों में।</b> शादी के बाद नया नामांकन करवाने के बजाय ट्रांसफर करवाएँ।</li>
+<li><b>गलत आय भरना।</b> आय की स्व-घोषणा सच्ची होनी चाहिए; गलत जानकारी पर बाद में लाभ रुक सकता है और कार्रवाई भी हो सकती है।</li>
+<li><b>धुंधले दस्तावेज़ अपलोड करना।</b> सत्यापन में आवेदन लौट आता है। साफ़ स्कैन लगाएँ — फोटो का साइज़ कम करने के लिए हमारा <a href="/tools/photo-exact-kb/">फोटो तय KB में टूल</a> मुफ़्त है।</li>
+</ol>
+<h2 id="s9">स्टेटस कैसे देखें और कार्ड कैसे डाउनलोड करें</h2>
+<p>आवेदन जमा करने के बाद मिली रसीद / नामांकन संख्या से जन आधार पोर्टल पर स्टेटस देखा जा सकता है। सत्यापन पूरा होने पर ई-कार्ड डाउनलोड होता है। सरकारी काम में ई-कार्ड का प्रिंट भी मान्य है। अपना जन आधार नंबर और मुखिया का मोबाइल नंबर हमेशा संभालकर रखें — यही दो चीज़ें आगे हर योजना में काम आती हैं।</p>
+<p>आधिकारिक वेबसाइट: <a href="https://janaadhaar.rajasthan.gov.in/" target="_blank" rel="noopener">janaadhaar.rajasthan.gov.in</a> और लॉगिन के लिए <a href="https://sso.rajasthan.gov.in/" target="_blank" rel="noopener">sso.rajasthan.gov.in</a>।</p>
+<h2 id="s10">ब्यावर में हम कैसे मदद करते हैं</h2>
+<p>Gopala &amp; Gahlot Group, ब्यावर के हमारे ई-मित्र केंद्र पर नया जन आधार नामांकन, सदस्य जोड़ना-हटाना, e-KYC, बैंक खाता बदलना और स्टेटस की जाँच — सब होता है। आने से पहले ऊपर दी गई सूची के कागज़ और परिवार के सदस्यों के आधार से जुड़ा मोबाइल साथ रखें, ताकि एक ही बार में काम हो जाए। पता और समय के लिए <a href="/contact/">संपर्क पेज</a> देखें। सेवा शुल्क: WhatsApp पर पूछें।</p>
+
+          <section class="ga-faq" id="faq"><h2>अक्सर पूछे जाने वाले सवाल (FAQ)</h2><h3>जन आधार कार्ड बनने में कितना समय लगता है?</h3><p>आवेदन जमा होने के बाद ज़रूरत अनुसार दो स्तर पर सत्यापन होता है। समय इस बात पर निर्भर करता है कि दस्तावेज़ सही और साफ़ हैं या नहीं। स्टेटस जन आधार पोर्टल पर नामांकन संख्या से देखते रहें।</p><h3>क्या पुरुष परिवार का मुखिया बन सकता है?</h3><p>हाँ, लेकिन तभी जब परिवार में 18 साल या उससे ज़्यादा उम्र की कोई महिला न हो। तब 21 साल या उससे ज़्यादा उम्र का पुरुष मुखिया बन सकता है।</p><h3>जन आधार में नाम गलत है, कैसे ठीक होगा?</h3><p>नाम, जन्म तारीख और लिंग आधार की e-KYC से आते हैं। आधार में गलती है तो पहले आधार में सुधार करवाएँ, फिर जन आधार में उस सदस्य की दोबारा e-KYC करवाएँ।</p><h3>5 साल से छोटे बच्चे का जन आधार में नाम कैसे जुड़ेगा?</h3><p>राजस्थान में जारी जन्म प्रमाण पत्र से बच्चे की e-KYC होती है। जन्म प्रमाण पत्र राज्य के बाहर का है तो बच्चे के आधार से e-KYC करनी होती है।</p><h3>क्या मैं घर बैठे जन आधार में बदलाव कर सकता हूँ?</h3><p>हाँ, अपनी SSO ID से जन आधार ऐप में लॉगिन करके नामांकन और संशोधन किए जा सकते हैं। दिक्कत आने पर नज़दीकी ई-मित्र केंद्र मदद कर सकता है।</p></section>
+          <p class="ga-note">ध्यान दें: यह सरकारी वेबसाइट नहीं है। यह लेख Gopala &amp; Gahlot Group, ब्यावर ने अपने अनुभव से आम जानकारी के लिए लिखा है। नियम, फॉर्म और तारीखें सरकार बदल सकती है — आवेदन से पहले संबंधित आधिकारिक पोर्टल पर ज़रूर जाँचें। अपना OTP या पासवर्ड किसी से साझा न करें। सवाल हों तो <a href="/contact/">हमसे संपर्क करें</a>।</p>
+          <h2>ये गाइड भी पढ़ें</h2>
+          <div class="ga-rel"><a class="ga-card" href="/updates/ration-card-naam-jodna-rajasthan/"><b>🍚 राशन कार्ड में नाम कैसे जोड़ें (राजस्थान, NFSA) — स्टेप बाय स्टेप गाइड</b><small>नवजात, बहू या छूटे सदस्य का नाम — जन आधार, rrcc पोर्टल, e-KYC</small></a><a class="ga-card" href="/updates/udyam-registration-msme-guide/"><b>🏭 उद्यम रजिस्ट्रेशन (MSME) — फायदे, पात्रता और पूरी प्रक्रिया हिंदी में</b><small>नई MSME सीमा, फायदे, प्रक्रिया और आम गलतियाँ</small></a><a class="ga-card" href="/updates/ngo-registration-rajasthan/"><b>🤝 राजस्थान में NGO / संस्था रजिस्ट्रेशन: सोसाइटी, ट्रस्ट या सेक्शन 8 — कौन-सा चुनें?</b><small>सोसाइटी बनाम ट्रस्ट बनाम सेक्शन 8, दस्तावेज़ और ऑनलाइन प्रक्रिया</small></a></div>
+          <p><a class="ga-cta" href="/updates/">सभी गाइड देखें →</a></p>
+        </article>
+      </main>
+      <footer class="x-foot">
+        <div class="x-foot__in">
+          <p class="x-foot__brand">Gopala &amp; Gahlot Group</p>
+          <nav aria-label="फुटर लिंक">
+            <a href="/about/"><span class="x-hi">हमारे बारे में</span><span class="x-en">About</span></a>
+            <a href="/contact/"><span class="x-hi">संपर्क</span><span class="x-en">Contact</span></a>
+            <a href="/privacy-policy/"><span class="x-hi">प्राइवेसी पॉलिसी</span><span class="x-en">Privacy policy</span></a>
+            <a href="/disclaimer/"><span class="x-hi">डिस्क्लेमर</span><span class="x-en">Disclaimer</span></a>
+            <a href="/terms/"><span class="x-hi">नियम व शर्तें</span><span class="x-en">Terms</span></a>
+            <a href="/updates/"><span class="x-hi">सरकारी अपडेट</span><span class="x-en">Updates</span></a>
+            <a href="https://whatsapp.com/channel/0029VbEd72zIyPtUqUbJSU1D" target="_blank" rel="noopener"><span class="x-hi">WhatsApp चैनल जॉइन करें — रोज़ के सरकारी अपडेट</span><span class="x-en">Join our WhatsApp channel — daily govt updates</span></a>
+          </nav>
+          <p class="x-hi">Gopala &amp; Gahlot Group एक स्वतंत्र सेवा केंद्र है, कोई सरकारी विभाग नहीं। यह सरकारी वेबसाइट नहीं है; अंतिम जानकारी के लिए सरकारी लिंक देखें। सरकारी फीस संबंधित विभाग के नियम अनुसार। अपना OTP या पासवर्ड किसी से साझा न करें। फीस: WhatsApp पर पूछें।</p>
+          <p class="x-en">Gopala &amp; Gahlot Group is an independent service centre, not a government department. This is not a government website; check the official links for the final information. Government fees follow the concerned department's rules. Never share your OTP or password with anyone.</p>
+          <p>© 2026 Gopala &amp; Gahlot Group · Vidyasagar Nilay, near Bank of Baroda, Diggi Mohalla, Beawar, Rajasthan 305901 · “Work Smart, Not Hard”</p>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="application/ld+json" data-gg="article">{"@context": "https://schema.org", "@type": "Article", "headline": "जन आधार कार्ड कैसे बनवाएँ और अपडेट करें — पूरी गाइड (राजस्थान)", "description": "राजस्थान जन आधार कार्ड बनवाने और अपडेट करने की आसान गाइड — पात्रता, मुखिया कौन बनेगा, दस्तावेज़, स्टेप-बाय-स्टेप प्रक्रिया, e-KYC और आम गलतियाँ।", "inLanguage": "hi", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "mainEntityOfPage": "https://gggroup.info/updates/jan-aadhaar-card-guide/", "image": "https://gggroup.info/gg-hero.jpg", "author": {"@type": "Organization", "name": "Gopala & Gahlot Group, Beawar", "url": "https://gggroup.info/about/"}, "publisher": {"@type": "Organization", "name": "Gopala & Gahlot Group", "logo": {"@type": "ImageObject", "url": "https://gggroup.info/gg-hero.jpg"}}}</script>
+    <script type="application/ld+json" data-gg="faq">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "जन आधार कार्ड बनने में कितना समय लगता है?", "acceptedAnswer": {"@type": "Answer", "text": "आवेदन जमा होने के बाद ज़रूरत अनुसार दो स्तर पर सत्यापन होता है। समय इस बात पर निर्भर करता है कि दस्तावेज़ सही और साफ़ हैं या नहीं। स्टेटस जन आधार पोर्टल पर नामांकन संख्या से देखते रहें।"}}, {"@type": "Question", "name": "क्या पुरुष परिवार का मुखिया बन सकता है?", "acceptedAnswer": {"@type": "Answer", "text": "हाँ, लेकिन तभी जब परिवार में 18 साल या उससे ज़्यादा उम्र की कोई महिला न हो। तब 21 साल या उससे ज़्यादा उम्र का पुरुष मुखिया बन सकता है।"}}, {"@type": "Question", "name": "जन आधार में नाम गलत है, कैसे ठीक होगा?", "acceptedAnswer": {"@type": "Answer", "text": "नाम, जन्म तारीख और लिंग आधार की e-KYC से आते हैं। आधार में गलती है तो पहले आधार में सुधार करवाएँ, फिर जन आधार में उस सदस्य की दोबारा e-KYC करवाएँ।"}}, {"@type": "Question", "name": "5 साल से छोटे बच्चे का जन आधार में नाम कैसे जुड़ेगा?", "acceptedAnswer": {"@type": "Answer", "text": "राजस्थान में जारी जन्म प्रमाण पत्र से बच्चे की e-KYC होती है। जन्म प्रमाण पत्र राज्य के बाहर का है तो बच्चे के आधार से e-KYC करनी होती है।"}}, {"@type": "Question", "name": "क्या मैं घर बैठे जन आधार में बदलाव कर सकता हूँ?", "acceptedAnswer": {"@type": "Answer", "text": "हाँ, अपनी SSO ID से जन आधार ऐप में लॉगिन करके नामांकन और संशोधन किए जा सकते हैं। दिक्कत आने पर नज़दीकी ई-मित्र केंद्र मदद कर सकता है।"}}]}</script>
+    <script type="application/ld+json" data-gg="crumb">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "होम", "item": "https://gggroup.info/"}, {"@type": "ListItem", "position": 2, "name": "गाइड", "item": "https://gggroup.info/updates/"}, {"@type": "ListItem", "position": 3, "name": "जन आधार कार्ड कैसे बनवाएँ और अपडेट करें — पूरी गाइड (राजस्थान)", "item": "https://gggroup.info/updates/jan-aadhaar-card-guide/"}]}</script>
+  </body>
+</html>
